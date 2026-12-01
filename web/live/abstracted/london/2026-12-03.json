@@ -1,0 +1,1011 @@
+{
+  "version": 1,
+  "title": "Abstracted Sync Matrix",
+  "subtitle": "London \u00b7 03 December 2026",
+  "icod": "2026-12-01T23:49:41Z",
+  "icod_source": "celestrak",
+  "source": "Predicted passes from Celestrak orbits (celestrak-2026-12-01T2349Z.json), computed with Skyfield",
+  "provenance": {
+    "all": {
+      "source": "Predicted passes from Celestrak orbits (celestrak-2026-12-01T2349Z.json), computed with Skyfield",
+      "icod": "2026-12-01T23:49:41Z",
+      "icod_source": "celestrak"
+    },
+    "EO": {
+      "source": "Predicted passes from Celestrak orbits (celestrak-2026-12-01T2349Z.json), computed with Skyfield",
+      "icod": "2026-12-01T23:49:41Z",
+      "icod_source": "celestrak",
+      "notes": "9 predicted passes from 9 of 15 configured satellites"
+    },
+    "SAR": {
+      "source": "Predicted passes from Celestrak orbits (celestrak-2026-12-01T2349Z.json), computed with Skyfield",
+      "icod": "2026-12-01T23:49:41Z",
+      "icod_source": "celestrak",
+      "notes": "15 predicted passes from 10 of 12 configured satellites"
+    }
+  },
+  "generated": "2026-12-01T23:51:37Z",
+  "locality": {
+    "id": "london",
+    "name": "London",
+    "lon": -0.1278,
+    "lat": 51.5074,
+    "timezone": "Europe/London",
+    "point": "POINT(-0.1278 51.5074)"
+  },
+  "window": {
+    "start": "2026-12-03T00:00:00Z",
+    "end": "2026-12-04T00:00:00Z",
+    "tick_minutes": 30
+  },
+  "groups": [
+    {
+      "id": "EO",
+      "label": "EO",
+      "color": "#08519c",
+      "tint": "#c6dbef",
+      "rows": [
+        {
+          "id": "GeoEye-1",
+          "label": "GeoEye-1"
+        },
+        {
+          "id": "Legion-1",
+          "label": "Legion-1"
+        },
+        {
+          "id": "Legion-2",
+          "label": "Legion-2"
+        },
+        {
+          "id": "Legion-3",
+          "label": "Legion-3"
+        },
+        {
+          "id": "Legion-4",
+          "label": "Legion-4"
+        },
+        {
+          "id": "Legion-5",
+          "label": "Legion-5"
+        },
+        {
+          "id": "Legion-6",
+          "label": "Legion-6"
+        },
+        {
+          "id": "Sentinel-2",
+          "label": "Sentinel-2"
+        },
+        {
+          "id": "Sentinel-3 OLCI",
+          "label": "Sentinel-3 OLCI"
+        },
+        {
+          "id": "WorldView-1",
+          "label": "WorldView-1"
+        },
+        {
+          "id": "WorldView-2",
+          "label": "WorldView-2"
+        },
+        {
+          "id": "WorldView-3",
+          "label": "WorldView-3"
+        }
+      ]
+    },
+    {
+      "id": "SAR",
+      "label": "SAR",
+      "color": "#525252",
+      "tint": "#d9d9d9",
+      "rows": [
+        {
+          "id": "Capella-11",
+          "label": "Capella-11"
+        },
+        {
+          "id": "Capella-13",
+          "label": "Capella-13"
+        },
+        {
+          "id": "Capella-14",
+          "label": "Capella-14"
+        },
+        {
+          "id": "Capella-15",
+          "label": "Capella-15"
+        },
+        {
+          "id": "Capella-16",
+          "label": "Capella-16"
+        },
+        {
+          "id": "Capella-17",
+          "label": "Capella-17"
+        },
+        {
+          "id": "Capella-18",
+          "label": "Capella-18"
+        },
+        {
+          "id": "Capella-19",
+          "label": "Capella-19"
+        },
+        {
+          "id": "Capella-20",
+          "label": "Capella-20"
+        },
+        {
+          "id": "Sentinel-1",
+          "label": "Sentinel-1"
+        }
+      ]
+    }
+  ],
+  "grouping": "Phenomenology",
+  "alt_groupings": [
+    {
+      "id": "provider",
+      "label": "Provider",
+      "groups": [
+        {
+          "id": "Capella",
+          "label": "Capella",
+          "color": "#525252",
+          "tint": "#d9d9d9",
+          "rows": [
+            {
+              "id": "Capella-11",
+              "label": "Capella-11"
+            },
+            {
+              "id": "Capella-13",
+              "label": "Capella-13"
+            },
+            {
+              "id": "Capella-14",
+              "label": "Capella-14"
+            },
+            {
+              "id": "Capella-15",
+              "label": "Capella-15"
+            },
+            {
+              "id": "Capella-16",
+              "label": "Capella-16"
+            },
+            {
+              "id": "Capella-17",
+              "label": "Capella-17"
+            },
+            {
+              "id": "Capella-18",
+              "label": "Capella-18"
+            },
+            {
+              "id": "Capella-19",
+              "label": "Capella-19"
+            },
+            {
+              "id": "Capella-20",
+              "label": "Capella-20"
+            }
+          ]
+        },
+        {
+          "id": "Copernicus",
+          "label": "Copernicus",
+          "color": "#08519c",
+          "tint": "#c6dbef",
+          "rows": [
+            {
+              "id": "Sentinel-1",
+              "label": "Sentinel-1"
+            },
+            {
+              "id": "Sentinel-2",
+              "label": "Sentinel-2"
+            },
+            {
+              "id": "Sentinel-3 OLCI",
+              "label": "Sentinel-3 OLCI"
+            }
+          ]
+        },
+        {
+          "id": "Vantor",
+          "label": "Vantor",
+          "color": "#6a51a3",
+          "tint": "#dadaeb",
+          "rows": [
+            {
+              "id": "GeoEye-1",
+              "label": "GeoEye-1"
+            },
+            {
+              "id": "Legion-1",
+              "label": "Legion-1"
+            },
+            {
+              "id": "Legion-2",
+              "label": "Legion-2"
+            },
+            {
+              "id": "Legion-3",
+              "label": "Legion-3"
+            },
+            {
+              "id": "Legion-4",
+              "label": "Legion-4"
+            },
+            {
+              "id": "Legion-5",
+              "label": "Legion-5"
+            },
+            {
+              "id": "Legion-6",
+              "label": "Legion-6"
+            },
+            {
+              "id": "WorldView-1",
+              "label": "WorldView-1"
+            },
+            {
+              "id": "WorldView-2",
+              "label": "WorldView-2"
+            },
+            {
+              "id": "WorldView-3",
+              "label": "WorldView-3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "row": "Capella-13",
+      "start": "2026-12-03T01:50:41Z",
+      "end": "2026-12-03T01:54:10Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-13-60419-0152Z",
+      "norad": 60419,
+      "label": "CAPELLA-13 (ACADIA-3) pass",
+      "notes": "Highest 65\u00b0 at 0152Z (sun -52\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 60419, epoch 2026-12-01 06:01Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T01:52:25Z",
+        "elevation": 65.2,
+        "azimuth": 155.2,
+        "sun_elevation": -52.3,
+        "sun_azimuth": 50.3
+      }
+    },
+    {
+      "row": "Capella-13",
+      "start": "2026-12-03T03:31:29Z",
+      "end": "2026-12-03T03:35:06Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-13-60419-0333Z",
+      "norad": 60419,
+      "label": "CAPELLA-13 (ACADIA-3) pass",
+      "notes": "Highest 73\u00b0 at 0333Z (sun -38\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 60419, epoch 2026-12-01 06:01Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T03:33:18Z",
+        "elevation": 72.8,
+        "azimuth": 356.0,
+        "sun_elevation": -38.2,
+        "sun_azimuth": 77.2
+      }
+    },
+    {
+      "row": "Capella-20",
+      "start": "2026-12-03T03:56:10Z",
+      "end": "2026-12-03T03:58:15Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-20-68485-0357Z",
+      "norad": 68485,
+      "label": "CAPELLA-20 (ACADIA-10) pass",
+      "notes": "Highest 42\u00b0 at 0357Z (sun -35\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 68485, epoch 2026-11-29 15:23Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T03:57:13Z",
+        "elevation": 41.9,
+        "azimuth": 291.9,
+        "sun_elevation": -34.5,
+        "sun_azimuth": 82.4
+      }
+    },
+    {
+      "row": "Capella-19",
+      "start": "2026-12-03T05:31:02Z",
+      "end": "2026-12-03T05:33:39Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-19-67384-0532Z",
+      "norad": 67384,
+      "label": "CAPELLA-19 (ACADIA-9) pass",
+      "notes": "Highest 47\u00b0 at 0532Z (sun -20\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 67384, epoch 2026-12-01 06:06Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T05:32:21Z",
+        "elevation": 47.0,
+        "azimuth": 99.1,
+        "sun_elevation": -19.8,
+        "sun_azimuth": 100.9
+      }
+    },
+    {
+      "row": "Capella-18",
+      "start": "2026-12-03T05:45:22Z",
+      "end": "2026-12-03T05:48:42Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-18-67385-0547Z",
+      "norad": 67385,
+      "label": "CAPELLA-18 (ACADIA-8) pass",
+      "notes": "Highest 65\u00b0 at 0547Z (sun -18\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 67385, epoch 2026-11-30 17:26Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T05:47:02Z",
+        "elevation": 64.6,
+        "azimuth": 101.8,
+        "sun_elevation": -17.6,
+        "sun_azimuth": 103.6
+      }
+    },
+    {
+      "row": "Sentinel-1",
+      "start": "2026-12-03T06:05:55Z",
+      "end": "2026-12-03T06:06:27Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Sentinel-1-62261-0606Z",
+      "norad": 62261,
+      "label": "SENTINEL-1C pass",
+      "notes": "Highest 44\u00b0 at 0606Z (sun -15\u00b0). Threshold 44\u201361\u00b0. Orbit: Celestrak NORAD 62261, epoch 2026-12-01 07:26Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T06:06:11Z",
+        "elevation": 44.5,
+        "azimuth": 98.5,
+        "sun_elevation": -14.7,
+        "sun_azimuth": 107.1
+      }
+    },
+    {
+      "row": "Capella-14",
+      "start": "2026-12-03T06:41:28Z",
+      "end": "2026-12-03T06:41:59Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-14-59444-0641Z",
+      "norad": 59444,
+      "label": "CAPELLA-14 (ACADIA-4) pass",
+      "notes": "Highest 35\u00b0 at 0641Z (sun -10\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 59444, epoch 2026-12-01 08:08Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T06:41:43Z",
+        "elevation": 35.4,
+        "azimuth": 173.8,
+        "sun_elevation": -9.5,
+        "sun_azimuth": 113.7
+      }
+    },
+    {
+      "row": "Capella-11",
+      "start": "2026-12-03T09:27:00Z",
+      "end": "2026-12-03T09:28:44Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-11-57693-0927Z",
+      "norad": 57693,
+      "label": "CAPELLA-11 (ACADIA-1) pass",
+      "notes": "Highest 39\u00b0 at 0927Z (sun 10\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 57693, epoch 2026-11-30 07:13Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T09:27:52Z",
+        "elevation": 39.1,
+        "azimuth": 146.1,
+        "sun_elevation": 10.1,
+        "sun_azimuth": 146.8
+      }
+    },
+    {
+      "row": "Sentinel-3 OLCI",
+      "start": "2026-12-03T10:29:28Z",
+      "end": "2026-12-03T10:32:06Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Sentinel-3 OLCI-43437-1030Z",
+      "norad": 43437,
+      "label": "SENTINEL-3B pass",
+      "notes": "Highest 71\u00b0 at 1030Z (sun 14\u00b0). Threshold 50\u00b0. Orbit: Celestrak NORAD 43437, epoch 2026-12-01 04:03Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T10:30:47Z",
+        "elevation": 71.0,
+        "azimuth": 103.4,
+        "sun_elevation": 14.4,
+        "sun_azimuth": 161.0
+      }
+    },
+    {
+      "row": "Capella-15",
+      "start": "2026-12-03T10:33:08Z",
+      "end": "2026-12-03T10:36:13Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-15-60544-1034Z",
+      "norad": 60544,
+      "label": "CAPELLA-15 (ACADIA-5) pass",
+      "notes": "Highest 59\u00b0 at 1034Z (sun 15\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 60544, epoch 2026-12-01 11:20Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T10:34:40Z",
+        "elevation": 58.6,
+        "azimuth": 100.8,
+        "sun_elevation": 14.6,
+        "sun_azimuth": 161.9
+      }
+    },
+    {
+      "row": "WorldView-3",
+      "start": "2026-12-03T10:34:38Z",
+      "end": "2026-12-03T10:35:35Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "WorldView-3-40115-1035Z",
+      "norad": 40115,
+      "label": "WORLDVIEW-3 (WV-3) pass",
+      "notes": "Highest 42\u00b0 at 1035Z (sun 15\u00b0). Threshold 40\u00b0. Orbit: Celestrak NORAD 40115, epoch 2026-12-01 11:06Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T10:35:06Z",
+        "elevation": 41.6,
+        "azimuth": 98.1,
+        "sun_elevation": 14.6,
+        "sun_azimuth": 162.0
+      }
+    },
+    {
+      "row": "GeoEye-1",
+      "start": "2026-12-03T11:00:12Z",
+      "end": "2026-12-03T11:03:31Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "GeoEye-1-33331-1101Z",
+      "norad": 33331,
+      "label": "GEOEYE 1 pass",
+      "notes": "Highest 78\u00b0 at 1101Z (sun 16\u00b0). Threshold 40\u00b0. Orbit: Celestrak NORAD 33331, epoch 2026-12-01 10:54Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T11:01:51Z",
+        "elevation": 78.1,
+        "azimuth": 103.6,
+        "sun_elevation": 15.7,
+        "sun_azimuth": 168.4
+      }
+    },
+    {
+      "row": "Sentinel-2",
+      "start": "2026-12-03T11:06:44Z",
+      "end": "2026-12-03T11:07:10Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Sentinel-2-42063-1106Z",
+      "norad": 42063,
+      "label": "SENTINEL-2B pass",
+      "notes": "Highest 80\u00b0 at 1106Z (sun 16\u00b0). Threshold 78\u00b0. Orbit: Celestrak NORAD 42063, epoch 2026-12-01 11:31Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T11:06:57Z",
+        "elevation": 80.3,
+        "azimuth": 104.9,
+        "sun_elevation": 15.8,
+        "sun_azimuth": 169.6
+      }
+    },
+    {
+      "row": "Sentinel-3 OLCI",
+      "start": "2026-12-03T11:07:52Z",
+      "end": "2026-12-03T11:09:57Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Sentinel-3 OLCI-41335-1108Z",
+      "norad": 41335,
+      "label": "SENTINEL-3A pass",
+      "notes": "Highest 60\u00b0 at 1108Z (sun 16\u00b0). Threshold 50\u00b0. Orbit: Celestrak NORAD 41335, epoch 2026-12-01 11:25Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T11:08:55Z",
+        "elevation": 60.3,
+        "azimuth": 291.0,
+        "sun_elevation": 15.9,
+        "sun_azimuth": 170.0
+      }
+    },
+    {
+      "row": "Legion-2",
+      "start": "2026-12-03T11:16:15Z",
+      "end": "2026-12-03T11:18:46Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Legion-2-59626-1117Z",
+      "norad": 59626,
+      "label": "LEGION 2 pass",
+      "notes": "Highest 78\u00b0 at 1117Z (sun 16\u00b0). Threshold 40\u00b0. Orbit: Celestrak NORAD 59626, epoch 2026-12-01 11:13Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T11:17:30Z",
+        "elevation": 78.2,
+        "azimuth": 102.8,
+        "sun_elevation": 16.1,
+        "sun_azimuth": 172.1
+      }
+    },
+    {
+      "row": "Sentinel-2",
+      "start": "2026-12-03T11:16:34Z",
+      "end": "2026-12-03T11:17:16Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Sentinel-2-40697-1116Z",
+      "norad": 40697,
+      "label": "SENTINEL-2A pass",
+      "notes": "Highest 86\u00b0 at 1116Z (sun 16\u00b0). Threshold 78\u00b0. Orbit: Celestrak NORAD 40697, epoch 2026-12-01 11:41Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T11:16:55Z",
+        "elevation": 86.1,
+        "azimuth": 286.7,
+        "sun_elevation": 16.1,
+        "sun_azimuth": 172.0
+      }
+    },
+    {
+      "row": "WorldView-2",
+      "start": "2026-12-03T11:47:05Z",
+      "end": "2026-12-03T11:49:04Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "WorldView-2-35946-1148Z",
+      "norad": 35946,
+      "label": "WORLDVIEW-2 (WV-2) pass",
+      "notes": "Highest 45\u00b0 at 1148Z (sun 16\u00b0). Threshold 40\u00b0. Orbit: Celestrak NORAD 35946, epoch 2026-12-01 05:46Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T11:48:05Z",
+        "elevation": 45.1,
+        "azimuth": 293.8,
+        "sun_elevation": 16.4,
+        "sun_azimuth": 179.5
+      }
+    },
+    {
+      "row": "Capella-16",
+      "start": "2026-12-03T11:53:21Z",
+      "end": "2026-12-03T11:53:45Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-16-65318-1153Z",
+      "norad": 65318,
+      "label": "CAPELLA-16 (ACADIA-6) pass",
+      "notes": "Highest 35\u00b0 at 1153Z (sun 16\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 65318, epoch 2026-12-01 11:09Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T11:53:33Z",
+        "elevation": 35.2,
+        "azimuth": 293.2,
+        "sun_elevation": 16.4,
+        "sun_azimuth": 180.8
+      }
+    },
+    {
+      "row": "Capella-17",
+      "start": "2026-12-03T13:06:43Z",
+      "end": "2026-12-03T13:08:02Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-17-64583-1307Z",
+      "norad": 64583,
+      "label": "CAPELLA-17 (ACADIA-7) pass",
+      "notes": "Highest 37\u00b0 at 1307Z (sun 14\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 64583, epoch 2026-11-30 13:46Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T13:07:22Z",
+        "elevation": 37.4,
+        "azimuth": 97.2,
+        "sun_elevation": 14.5,
+        "sun_azimuth": 198.4
+      }
+    },
+    {
+      "row": "Capella-20",
+      "start": "2026-12-03T13:19:01Z",
+      "end": "2026-12-03T13:19:52Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-20-68485-1319Z",
+      "norad": 68485,
+      "label": "CAPELLA-20 (ACADIA-10) pass",
+      "notes": "Highest 36\u00b0 at 1319Z (sun 14\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 68485, epoch 2026-11-29 15:23Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T13:19:26Z",
+        "elevation": 35.9,
+        "azimuth": 66.6,
+        "sun_elevation": 13.9,
+        "sun_azimuth": 201.2
+      }
+    },
+    {
+      "row": "Capella-11",
+      "start": "2026-12-03T14:27:50Z",
+      "end": "2026-12-03T14:30:55Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-11-57693-1429Z",
+      "norad": 57693,
+      "label": "CAPELLA-11 (ACADIA-1) pass",
+      "notes": "Highest 55\u00b0 at 1429Z (sun 9\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 57693, epoch 2026-11-30 07:13Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T14:29:22Z",
+        "elevation": 54.8,
+        "azimuth": 208.1,
+        "sun_elevation": 8.6,
+        "sun_azimuth": 216.8
+      }
+    },
+    {
+      "row": "WorldView-1",
+      "start": "2026-12-03T14:28:56Z",
+      "end": "2026-12-03T14:30:40Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "WorldView-1-32060-1429Z",
+      "norad": 32060,
+      "label": "WORLDVIEW-1 (WV-1) pass",
+      "notes": "Highest 51\u00b0 at 1429Z (sun 9\u00b0). Threshold 40\u00b0. Orbit: Celestrak NORAD 32060, epoch 2026-12-01 11:32Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T14:29:48Z",
+        "elevation": 50.6,
+        "azimuth": 288.5,
+        "sun_elevation": 8.6,
+        "sun_azimuth": 216.9
+      }
+    },
+    {
+      "row": "Capella-19",
+      "start": "2026-12-03T16:28:35Z",
+      "end": "2026-12-03T16:31:59Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-19-67384-1630Z",
+      "norad": 67384,
+      "label": "CAPELLA-19 (ACADIA-9) pass",
+      "notes": "Highest 69\u00b0 at 1630Z (sun -6\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 67384, epoch 2026-12-01 06:06Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T16:30:16Z",
+        "elevation": 69.0,
+        "azimuth": 72.7,
+        "sun_elevation": -5.6,
+        "sun_azimuth": 241.0
+      }
+    },
+    {
+      "row": "Capella-16",
+      "start": "2026-12-03T21:11:55Z",
+      "end": "2026-12-03T21:13:04Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-16-65318-2112Z",
+      "norad": 65318,
+      "label": "CAPELLA-16 (ACADIA-6) pass",
+      "notes": "Highest 37\u00b0 at 2112Z (sun -48\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 65318, epoch 2026-12-01 11:09Z, fetched 2026-12-01T23:49:41Z.",
+      "pass": {
+        "peak": "2026-12-03T21:12:29Z",
+        "elevation": 36.9,
+        "azimuth": 67.2,
+        "sun_elevation": -47.8,
+        "sun_azimuth": 298.8
+      }
+    }
+  ],
+  "status_styles": {
+    "Predicted": {
+      "fill": "tint"
+    },
+    "Collected": {
+      "fill": "tint"
+    },
+    "High": {
+      "fill": "tint"
+    },
+    "Moderate": {
+      "fill": "tint"
+    },
+    "Low": {
+      "fill": "tint"
+    },
+    "No Concern": {
+      "fill": "tint"
+    }
+  },
+  "icod_ageing": {
+    "ageing_after_hours": 30,
+    "stale_after_hours": 54
+  },
+  "seclabs": {
+    "labels": [
+      {
+        "name": "UNCLASSIFIED",
+        "color": "#1a9850",
+        "text_color": "#ffffff"
+      }
+    ],
+    "ceiling": "UNCLASSIFIED"
+  },
+  "daylight": {
+    "step_minutes": 10,
+    "elevations": [
+      -60.5,
+      -60.3,
+      -60.0,
+      -59.6,
+      -59.0,
+      -58.4,
+      -57.6,
+      -56.7,
+      -55.8,
+      -54.8,
+      -53.7,
+      -52.5,
+      -51.3,
+      -50.1,
+      -48.8,
+      -47.4,
+      -46.0,
+      -44.6,
+      -43.2,
+      -41.7,
+      -40.2,
+      -38.7,
+      -37.2,
+      -35.7,
+      -34.1,
+      -32.6,
+      -31.0,
+      -29.5,
+      -27.9,
+      -26.4,
+      -24.8,
+      -23.3,
+      -21.7,
+      -20.2,
+      -18.7,
+      -17.1,
+      -15.6,
+      -14.1,
+      -12.7,
+      -11.2,
+      -9.8,
+      -8.3,
+      -6.9,
+      -5.6,
+      -4.2,
+      -2.8,
+      -1.5,
+      0.2,
+      1.2,
+      2.3,
+      3.4,
+      4.5,
+      5.6,
+      6.6,
+      7.6,
+      8.5,
+      9.4,
+      10.3,
+      11.1,
+      11.9,
+      12.6,
+      13.2,
+      13.8,
+      14.3,
+      14.8,
+      15.2,
+      15.6,
+      15.9,
+      16.1,
+      16.3,
+      16.4,
+      16.4,
+      16.4,
+      16.3,
+      16.1,
+      15.9,
+      15.6,
+      15.3,
+      14.8,
+      14.4,
+      13.8,
+      13.2,
+      12.6,
+      11.9,
+      11.1,
+      10.3,
+      9.5,
+      8.6,
+      7.6,
+      6.6,
+      5.6,
+      4.5,
+      3.5,
+      2.4,
+      1.3,
+      0.2,
+      -1.4,
+      -2.8,
+      -4.2,
+      -5.5,
+      -6.9,
+      -8.3,
+      -9.7,
+      -11.2,
+      -12.6,
+      -14.1,
+      -15.6,
+      -17.1,
+      -18.6,
+      -20.1,
+      -21.7,
+      -23.2,
+      -24.8,
+      -26.3,
+      -27.9,
+      -29.4,
+      -31.0,
+      -32.5,
+      -34.1,
+      -35.6,
+      -37.2,
+      -38.7,
+      -40.2,
+      -41.7,
+      -43.2,
+      -44.6,
+      -46.0,
+      -47.4,
+      -48.8,
+      -50.1,
+      -51.4,
+      -52.6,
+      -53.7,
+      -54.8,
+      -55.9,
+      -56.8,
+      -57.7,
+      -58.4,
+      -59.1,
+      -59.7,
+      -60.1,
+      -60.4,
+      -60.6,
+      -60.7,
+      -60.6
+    ],
+    "sun": {
+      "dawn": "2026-12-03T07:06:47Z",
+      "sunrise": "2026-12-03T07:46:49Z",
+      "sunset": "2026-12-03T15:53:28Z",
+      "dusk": "2026-12-03T16:33:29Z"
+    }
+  },
+  "markers": [],
+  "banners": [],
+  "label": "Abstracted Sync Matrix",
+  "rules": {
+    "GeoEye-1": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Legion-1": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Legion-2": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Legion-3": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Legion-4": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Legion-5": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Legion-6": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Sentinel-2": {
+      "min_elevation": 78,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Sentinel-3 OLCI": {
+      "min_elevation": 50,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "WorldView-1": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "WorldView-2": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "WorldView-3": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Capella-11": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-13": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-14": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-15": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-16": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-17": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-18": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-19": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-20": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Sentinel-1": {
+      "min_elevation": 44,
+      "max_elevation": 61,
+      "group": "SAR"
+    }
+  },
+  "rules_metadata": {
+    "rules_hash": "26968484e6f4",
+    "catalogue_version": "2026.11.04"
+  }
+}
