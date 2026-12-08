@@ -15,8 +15,12 @@ import export_payload as ep
 import predict_passes as pp
 from paths import REPO
 
-from astral import Observer
-from astral.sun import elevation as sun_elevation
+from shapely.geometry import Point
+from wherewhen import is_daylight, sun_position
+
+
+def sun_elevation(lat, lon, when):
+    return sun_position(Point(lon, lat), when)["Altitude (Degrees)"]
 
 CONFIG = pp.load_catalogue(REPO / "config" / "catalogue.json")
 MATRIX = ep.load_config(REPO / "config" / "matrix.json")
@@ -71,11 +75,9 @@ def test_passes_reach_the_rows_threshold(site):
 
 def test_optical_passes_are_in_daylight(site):
     lat, lon, events = site
-    observer = Observer(latitude=lat, longitude=lon)
     for e in events:
         if CONFIG["satellites"][e["satellite"]].get("needs_daylight"):
-            peak = ep.parse_iso(e["start"]) + (ep.parse_iso(e["end"]) - ep.parse_iso(e["start"])) / 2
-            assert sun_elevation(observer, peak) > -1, e["id"]
+            assert is_daylight(Point(lon, lat), ep.parse_iso(e["pass"]["peak"])), e["id"]
 
 
 def test_optical_passes_need_the_sun_in_the_high_arctic():
@@ -83,8 +85,7 @@ def test_optical_passes_need_the_sun_in_the_high_arctic():
     # rises at 78N that day there can be no EO passes; IR works in the dark.
     lat, lon = SITES["high-arctic"]
     events = pp.predict_windows(CONFIG, SNAPSHOT, lat, lon, DAY, END)
-    observer = Observer(latitude=lat, longitude=lon)
-    sun_up = any(sun_elevation(observer, DAY + timedelta(minutes=10 * i)) > 0 for i in range(145))
+    sun_up = any(is_daylight(Point(lon, lat), DAY + timedelta(minutes=10 * i)) for i in range(145))
     if not sun_up:
         assert not [e for e in events if GROUP[e["satellite"]] == "EO"]
     assert [e for e in events if GROUP[e["satellite"]] == "IR"]
@@ -168,15 +169,14 @@ def test_live_notes_count_the_spacecraft_that_pass():
 def test_windows_carry_the_pass_geometry_at_the_peak(site):
     # For a collection request: when the satellite is highest, where it is, and where the sun is.
     lat, lon, events = site
-    observer = Observer(latitude=lat, longitude=lon)
     for e in events:
         g, spec = e["pass"], CONFIG["satellites"][e["satellite"]]
         assert e["start"] <= g["peak"] <= e["end"], e["id"]
         assert spec["min_elevation"] - 0.1 <= g["elevation"] <= spec.get("max_elevation", 90) + 0.1, e["id"]
         assert 0 <= g["azimuth"] < 360 and 0 <= g["sun_azimuth"] < 360
-        assert g["sun_elevation"] == pytest.approx(sun_elevation(observer, ep.parse_iso(g["peak"])), abs=0.1)
+        assert g["sun_elevation"] == pytest.approx(sun_elevation(lat, lon, ep.parse_iso(g["peak"])), abs=0.1)
         if spec.get("needs_daylight"):
-            assert g["sun_elevation"] > 0
+            assert g["sun_elevation"] > -0.9  # up: centre above -0.833 deg (geometric, rounded to 0.1)
         # Clipped only where the window is the day's edge, not a rise or set.
         assert ("start" in g.get("clipped", [])) == (ep.parse_iso(e["start"]) == DAY), e["id"]
         assert ("end" in g.get("clipped", [])) == (ep.parse_iso(e["end"]) == END), e["id"]

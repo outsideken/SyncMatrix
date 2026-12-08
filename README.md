@@ -166,12 +166,15 @@ and the Matrix dropdown name come from the view's `title` (and optional
 ## Daylight shading
 
 The background shows day and night at the payload's locality. The
-exporter samples the sun's elevation every 10 minutes (`daylight.elevations`)
+exporter samples the sun's elevation every 10 minutes (`daylight.elevations`:
+the geometric height of the sun's centre, no refraction, from
+[wherewhen](https://github.com/outsideken/wherewhen)'s ephem functions)
 and the page draws one smooth gradient: clear in daylight, then progressively
 darker through civil (0 to -6 deg), nautical (to -12 deg) and astronomical
 (to -18 deg) twilight to full night. This replaces the original matplotlib version's three fixed
 15-minute layers. Hover the background for dawn, sunrise, sunset and dusk
-times. Polar day and night need no special handling.
+times (sunrise and sunset: the sun's centre at -0.833 deg, which allows for
+refraction and the sun's radius; dawn and dusk: civil twilight, -6 deg). Polar day and night need no special handling.
 
 ## ICOD (Information Cut-Off Date)
 

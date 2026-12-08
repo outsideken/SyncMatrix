@@ -989,8 +989,9 @@
               `the closest approach.</p>`;
     }
     if (daylight) {
-      html += `<h3>Daylight</h3><p>Rows marked <b>Sun up</b> (optical) count a pass only when the sun is above ` +
-              `the horizon at ${place} at the satellite's closest approach. The chart's day/night shading is the ` +
+      html += `<h3>Daylight</h3><p>Rows marked <b>Sun up</b> (optical) count a pass only when the sun is up ` +
+              `at ${place} at the satellite's closest approach: between sunrise and sunset, so the sun's centre is ` +
+              `above -0.833° (refraction plus the sun's radius). The chart's day/night shading is the ` +
               `sun's elevation there through the day.</p>`;
     }
     // Simplified draws one row per group: none of its rows is a sensor row with a rule.

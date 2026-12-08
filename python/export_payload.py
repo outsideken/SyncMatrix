@@ -42,9 +42,9 @@ from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from astral import Observer
-from astral.sun import dawn, dusk, elevation, sunrise, sunset
+from shapely.geometry import Point
 from timezonefinder import TimezoneFinder
+from wherewhen import get_solar_data, sun_position
 
 PAYLOAD_VERSION = 1
 DEFAULT_GROUP_COLOR = "#525252"   # ColorBrewer Greys, dark end
@@ -482,23 +482,39 @@ def build_daylight(lon: float, lat: float, window_start: datetime, window_end: d
     -18) shade progressively darker. This replaces the original matplotlib version's three fixed
     15-minute layers. Sampling the elevation (rather than computing sunrise/
     sunset intervals) also copes with polar day and night.
+
+    The sun comes from wherewhen (ephem). Elevations are the geometric height
+    of the sun's centre (no refraction), which is what the twilight depression
+    angles are measured against. Sunrise and sunset are the centre crossing
+    -0.833 deg; dawn and dusk are civil twilight (-6 deg).
     """
-    observer = Observer(latitude=lat, longitude=lon)
+    where = Point(lon, lat)
     steps = int((window_end - window_start).total_seconds() // (step_minutes * 60))
-    elevations = [round(elevation(observer, window_start + timedelta(minutes=step_minutes * i)), 1)
+    elevations = [round(sun_position(where, window_start + timedelta(minutes=step_minutes * i))["Altitude (Degrees)"], 1)
                   for i in range(steps + 1)]
+    return {"step_minutes": step_minutes, "elevations": elevations,
+            "sun": sun_times(where, window_start, window_end)}
 
-    # Named times for tooltips; any may be missing at high latitudes.
-    sun_times = {}
-    for name, fn in (("dawn", dawn), ("sunrise", sunrise), ("sunset", sunset), ("dusk", dusk)):
-        try:
-            t = fn(observer, window_start.date(), tzinfo=timezone.utc)
-            if window_start <= t <= window_end:
-                sun_times[name] = iso(t)
-        except ValueError:
-            pass
 
-    return {"step_minutes": step_minutes, "elevations": elevations, "sun": sun_times}
+def sun_times(where: Point, window_start: datetime, window_end: datetime) -> dict:
+    """Dawn, sunrise, sunset and dusk inside the window, for tooltips (ISO UTC).
+
+    wherewhen works in the locality's local days, and a UTC window can span
+    two of them, so both are asked and the first time of each name inside the
+    window is kept. Any may be missing (polar day or night).
+    """
+    found = {}
+    for moment in (window_start, window_end - timedelta(seconds=1)):
+        solar = get_solar_data(where, moment)
+        civil = solar["Civil"] or {}
+        for name, t in (("dawn", civil.get("Dawn")), ("sunrise", solar["Sunrise"]),
+                        ("sunset", solar["Sunset"]), ("dusk", civil.get("Dusk"))):
+            if t is None:
+                continue
+            t = t.astimezone(timezone.utc).replace(microsecond=0)
+            if window_start <= t <= window_end and (name not in found or t < found[name]):
+                found[name] = t
+    return {name: iso(found[name]) for name in ("dawn", "sunrise", "sunset", "dusk") if name in found}
 
 
 def resolve_locality(locality: dict = None) -> dict:
