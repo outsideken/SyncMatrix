@@ -1,7 +1,7 @@
 """Predict when each satellite row can image a locality, from public orbit data.
 
 Orbits come from a Celestrak snapshot (scripts/fetch_tles.py); passes are
-computed with Skyfield. The prediction catalogue (config/catalogue.json) says,
+computed with Skyfield. The sun comes from wherewhen (ephem). The prediction catalogue (config/catalogue.json) says,
 per matrix row, which spacecraft it covers and when a pass counts:
 
     "Sentinel-2": {"norad": [40697, 42063, 60989], "min_elevation": 78, "needs_daylight": true}
@@ -14,14 +14,16 @@ per matrix row, which spacecraft it covers and when a pass counts:
   highest point stays at or below this, i.e. the locality falls in the swath
   rather than under the satellite.
 - needs_daylight: optical (EO) rows; the sun must be up at the locality when
-  the satellite is highest.
+  the satellite is highest: between sunrise and sunset, i.e. the sun's centre
+  above -0.833 deg (refraction plus the sun's radius), as wherewhen's
+  is_daylight defines it.
 
 Each window also records its pass geometry at the peak (when the satellite is
 highest), for a collection request:
 
     "pass": {"peak": "2026-10-31T00:03:12Z",
              "elevation": 24.1, "azimuth": 187.4,           (satellite seen from the locality)
-             "sun_elevation": 26.0, "sun_azimuth": 301.2,
+             "sun_elevation": 26.0, "sun_azimuth": 301.2,   (sun's centre, geometric: no refraction)
              "clipped": ["start"]}                           (only when the window cuts the pass)
 
 "clipped" names the end(s) of the window that are the day's edge (UTC
@@ -36,10 +38,9 @@ import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from astral import Observer
-from astral.sun import azimuth as sun_azimuth
-from astral.sun import elevation as sun_elevation
+from shapely.geometry import Point
 from skyfield.api import EarthSatellite, load, wgs84
+from wherewhen import is_daylight, sun_position
 
 TS = load.timescale(builtin=True)  # bundled leap-second data; no download
 
@@ -137,7 +138,7 @@ def load_catalogue(path) -> dict:
 def predict_windows(catalogue: dict, snapshot: dict, lat: float, lon: float,
                     start: datetime, end: datetime) -> list:
     """Access windows (one per pass) for every row in the catalogue."""
-    observer = Observer(latitude=lat, longitude=lon)
+    where = Point(lon, lat)
     fetched = snapshot["fetched"]
     events = []
     for row, spec in catalogue.get("satellites", {}).items():
@@ -147,12 +148,13 @@ def predict_windows(catalogue: dict, snapshot: dict, lat: float, lon: float,
             for rise, peak, set_, max_el, az, clipped in passes(sat, lat, lon, start, end, spec["min_elevation"]):
                 if "max_elevation" in spec and max_el > spec["max_elevation"]:
                     continue  # SAR images to the side: the locality is under the satellite, not in the swath
-                sun = sun_elevation(observer, peak)
-                if spec.get("needs_daylight") and sun <= 0:
+                if spec.get("needs_daylight") and not is_daylight(where, peak):
                     continue  # optical sensor in the dark
+                sun_at_peak = sun_position(where, peak)
+                sun = sun_at_peak["Altitude (Degrees)"]
                 name = record["OBJECT_NAME"]
                 geometry = {"peak": iso(peak), "elevation": round(max_el, 1), "azimuth": bearing(az),
-                            "sun_elevation": round(sun, 1), "sun_azimuth": bearing(sun_azimuth(observer, peak))}
+                            "sun_elevation": round(sun, 1), "sun_azimuth": bearing(sun_at_peak["Azimuth (Degrees)"])}
                 if clipped:
                     geometry["clipped"] = clipped
                 events.append({

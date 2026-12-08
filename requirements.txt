@@ -1,6 +1,8 @@
 # Runtime dependencies of python/export_payload.py and python/predict_passes.py.
 # Pinned: pass predictions depend on the exact Skyfield/sgp4/NumPy versions, and
 # CI checks web/live against a fresh build. Transitive versions: constraints.txt.
-astral==3.2
 timezonefinder==9.2.0
 skyfield==1.55
+# The sun (ephem): the toolkit's functions, pinned to a release tag. pip can't take
+# a URL in constraints.txt, so wherewhen's own pins (ephem, shapely, ...) are there.
+wherewhen @ git+https://github.com/outsideken/wherewhen@wherewhen-v0.7.0

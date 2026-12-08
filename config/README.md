@@ -122,7 +122,9 @@ drawing.
 each spacecraft); `min_elevation` is degrees above the locality's horizon for
 a pass to count; optional `max_elevation` is for the SAR rows, Capella and Sentinel-1 (the highest
 point must stay at or below it, so the locality is in the swath);
-`needs_daylight` is for optical rows (sun up at the locality). `seclab` is
+`needs_daylight` is for optical rows (sun up at the locality at the pass peak:
+between sunrise and sunset, the centre above -0.833 deg, as wherewhen's
+`is_daylight` defines it). `seclab` is
 the security label written on every predicted window; a row may set its own
 `seclab` instead. Every row here
 must be a row of `matrix.json`. `scripts/fetch_tles.py` downloads orbits for
