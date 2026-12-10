@@ -1,0 +1,541 @@
+{
+  "version": 1,
+  "title": "Abstracted Sync Matrix",
+  "subtitle": "Gao \u00b7 12 December 2026",
+  "icod": "2026-12-10T20:50:48Z",
+  "icod_source": "celestrak",
+  "source": "Predicted passes from Celestrak orbits (celestrak-2026-12-10T2050Z.json), computed with Skyfield",
+  "provenance": {
+    "all": {
+      "source": "Predicted passes from Celestrak orbits (celestrak-2026-12-10T2050Z.json), computed with Skyfield",
+      "icod": "2026-12-10T20:50:48Z",
+      "icod_source": "celestrak"
+    },
+    "IR": {
+      "source": "Predicted passes from Celestrak orbits (celestrak-2026-12-10T2050Z.json), computed with Skyfield",
+      "icod": "2026-12-10T20:50:48Z",
+      "icod_source": "celestrak",
+      "notes": "11 predicted passes from 7 of 7 configured satellites"
+    }
+  },
+  "generated": "2026-12-10T20:53:36Z",
+  "locality": {
+    "id": "gao",
+    "name": "Gao",
+    "lon": -0.0444,
+    "lat": 16.2717,
+    "timezone": "Africa/Bamako",
+    "point": "POINT(-0.0444 16.2717)"
+  },
+  "window": {
+    "start": "2026-12-12T00:00:00Z",
+    "end": "2026-12-13T00:00:00Z",
+    "tick_minutes": 30
+  },
+  "groups": [
+    {
+      "id": "IR",
+      "label": "IR",
+      "color": "#cb181d",
+      "tint": "#fcbba1",
+      "rows": [
+        {
+          "id": "Aqua MODIS",
+          "label": "Aqua MODIS"
+        },
+        {
+          "id": "NOAA-20 VIIRS",
+          "label": "NOAA-20 VIIRS"
+        },
+        {
+          "id": "NOAA-21 VIIRS",
+          "label": "NOAA-21 VIIRS"
+        },
+        {
+          "id": "S-NPP VIIRS",
+          "label": "S-NPP VIIRS"
+        },
+        {
+          "id": "Sentinel-3 SLSTR",
+          "label": "Sentinel-3 SLSTR"
+        },
+        {
+          "id": "Terra MODIS",
+          "label": "Terra MODIS"
+        }
+      ]
+    }
+  ],
+  "grouping": "Phenomenology",
+  "alt_groupings": [
+    {
+      "id": "provider",
+      "label": "Provider",
+      "groups": [
+        {
+          "id": "Copernicus",
+          "label": "Copernicus",
+          "color": "#08519c",
+          "tint": "#c6dbef",
+          "rows": [
+            {
+              "id": "Sentinel-3 SLSTR",
+              "label": "Sentinel-3 SLSTR"
+            }
+          ]
+        },
+        {
+          "id": "NASA FIRMS",
+          "label": "NASA FIRMS",
+          "color": "#cb181d",
+          "tint": "#fcbba1",
+          "rows": [
+            {
+              "id": "Aqua MODIS",
+              "label": "Aqua MODIS"
+            },
+            {
+              "id": "NOAA-20 VIIRS",
+              "label": "NOAA-20 VIIRS"
+            },
+            {
+              "id": "NOAA-21 VIIRS",
+              "label": "NOAA-21 VIIRS"
+            },
+            {
+              "id": "S-NPP VIIRS",
+              "label": "S-NPP VIIRS"
+            },
+            {
+              "id": "Terra MODIS",
+              "label": "Terra MODIS"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "row": "NOAA-21 VIIRS",
+      "start": "2026-12-12T00:54:39Z",
+      "end": "2026-12-12T01:00:29Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "NOAA-21 VIIRS-54234-0057Z",
+      "norad": 54234,
+      "label": "NOAA 21 (JPSS-2) pass",
+      "notes": "Highest 33\u00b0 at 0057Z (sun -74\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 54234, epoch 2026-12-10 14:21Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T00:57:34Z",
+        "elevation": 33.4,
+        "azimuth": 100.4,
+        "sun_elevation": -73.5,
+        "sun_azimuth": 116.8
+      }
+    },
+    {
+      "row": "NOAA-20 VIIRS",
+      "start": "2026-12-12T01:51:06Z",
+      "end": "2026-12-12T01:58:35Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "NOAA-20 VIIRS-43013-0154Z",
+      "norad": 43013,
+      "label": "NOAA 20 (JPSS-1) pass",
+      "notes": "Highest 67\u00b0 at 0154Z (sun -61\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 43013, epoch 2026-12-10 13:37Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T01:54:51Z",
+        "elevation": 66.9,
+        "azimuth": 283.6,
+        "sun_elevation": -60.7,
+        "sun_azimuth": 108.3
+      }
+    },
+    {
+      "row": "Aqua MODIS",
+      "start": "2026-12-12T04:41:31Z",
+      "end": "2026-12-12T04:43:43Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Aqua MODIS-27424-0442Z",
+      "norad": 27424,
+      "label": "AQUA pass",
+      "notes": "Highest 28\u00b0 at 0442Z (sun -22\u00b0). Threshold 25\u00b0. Orbit: Celestrak NORAD 27424, epoch 2026-12-10 14:47Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T04:42:37Z",
+        "elevation": 27.7,
+        "azimuth": 285.4,
+        "sun_elevation": -22.3,
+        "sun_azimuth": 108.8
+      }
+    },
+    {
+      "row": "Terra MODIS",
+      "start": "2026-12-12T08:24:30Z",
+      "end": "2026-12-12T08:29:42Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Terra MODIS-25994-0827Z",
+      "norad": 25994,
+      "label": "TERRA pass",
+      "notes": "Highest 61\u00b0 at 0827Z (sun 26\u00b0). Threshold 25\u00b0. Orbit: Celestrak NORAD 25994, epoch 2026-12-10 15:12Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T08:27:06Z",
+        "elevation": 61.2,
+        "azimuth": 101.2,
+        "sun_elevation": 26.0,
+        "sun_azimuth": 126.6
+      }
+    },
+    {
+      "row": "Sentinel-3 SLSTR",
+      "start": "2026-12-12T10:05:23Z",
+      "end": "2026-12-12T10:08:43Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Sentinel-3 SLSTR-43437-1007Z",
+      "norad": 43437,
+      "label": "SENTINEL-3B pass",
+      "notes": "Highest 81\u00b0 at 1007Z (sun 43\u00b0). Threshold 45\u00b0. Orbit: Celestrak NORAD 43437, epoch 2026-12-10 03:29Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T10:07:03Z",
+        "elevation": 81.0,
+        "azimuth": 102.8,
+        "sun_elevation": 42.8,
+        "sun_azimuth": 145.7
+      }
+    },
+    {
+      "row": "NOAA-20 VIIRS",
+      "start": "2026-12-12T13:00:44Z",
+      "end": "2026-12-12T13:07:59Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "NOAA-20 VIIRS-43013-1304Z",
+      "norad": 43013,
+      "label": "NOAA 20 (JPSS-1) pass",
+      "notes": "Highest 56\u00b0 at 1304Z (sun 47\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 43013, epoch 2026-12-10 13:37Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T13:04:22Z",
+        "elevation": 56.0,
+        "azimuth": 75.8,
+        "sun_elevation": 47.0,
+        "sun_azimuth": 204.1
+      }
+    },
+    {
+      "row": "S-NPP VIIRS",
+      "start": "2026-12-12T13:17:10Z",
+      "end": "2026-12-12T13:24:26Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "S-NPP VIIRS-37849-1320Z",
+      "norad": 37849,
+      "label": "SUOMI NPP pass",
+      "notes": "Highest 65\u00b0 at 1320Z (sun 45\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 37849, epoch 2026-12-09 12:08Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T13:20:43Z",
+        "elevation": 64.5,
+        "azimuth": 75.7,
+        "sun_elevation": 45.3,
+        "sun_azimuth": 208.9
+      }
+    },
+    {
+      "row": "NOAA-21 VIIRS",
+      "start": "2026-12-12T13:43:58Z",
+      "end": "2026-12-12T13:50:19Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "NOAA-21 VIIRS-54234-1347Z",
+      "norad": 54234,
+      "label": "NOAA 21 (JPSS-2) pass",
+      "notes": "Highest 38\u00b0 at 1347Z (sun 42\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 54234, epoch 2026-12-10 14:21Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T13:47:08Z",
+        "elevation": 38.3,
+        "azimuth": 259.3,
+        "sun_elevation": 41.9,
+        "sun_azimuth": 215.9
+      }
+    },
+    {
+      "row": "Aqua MODIS",
+      "start": "2026-12-12T15:30:15Z",
+      "end": "2026-12-12T15:35:31Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Aqua MODIS-27424-1532Z",
+      "norad": 27424,
+      "label": "AQUA pass",
+      "notes": "Highest 65\u00b0 at 1532Z (sun 24\u00b0). Threshold 25\u00b0. Orbit: Celestrak NORAD 27424, epoch 2026-12-10 14:47Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T15:32:53Z",
+        "elevation": 64.7,
+        "azimuth": 76.8,
+        "sun_elevation": 23.6,
+        "sun_azimuth": 235.0
+      }
+    },
+    {
+      "row": "Terra MODIS",
+      "start": "2026-12-12T20:52:36Z",
+      "end": "2026-12-12T20:56:02Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Terra MODIS-25994-2054Z",
+      "norad": 25994,
+      "label": "TERRA pass",
+      "notes": "Highest 33\u00b0 at 2054Z (sun -47\u00b0). Threshold 25\u00b0. Orbit: Celestrak NORAD 25994, epoch 2026-12-10 15:12Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T20:54:19Z",
+        "elevation": 32.6,
+        "azimuth": 260.3,
+        "sun_elevation": -47.3,
+        "sun_azimuth": 253.3
+      }
+    },
+    {
+      "row": "Sentinel-3 SLSTR",
+      "start": "2026-12-12T21:49:36Z",
+      "end": "2026-12-12T21:52:59Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Sentinel-3 SLSTR-41335-2151Z",
+      "norad": 41335,
+      "label": "SENTINEL-3A pass",
+      "notes": "Highest 88\u00b0 at 2151Z (sun -60\u00b0). Threshold 45\u00b0. Orbit: Celestrak NORAD 41335, epoch 2026-12-10 14:14Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T21:51:18Z",
+        "elevation": 88.4,
+        "azimuth": 257.5,
+        "sun_elevation": -60.4,
+        "sun_azimuth": 251.7
+      }
+    }
+  ],
+  "status_styles": {
+    "Predicted": {
+      "fill": "tint"
+    },
+    "Collected": {
+      "fill": "tint"
+    },
+    "High": {
+      "fill": "tint"
+    },
+    "Moderate": {
+      "fill": "tint"
+    },
+    "Low": {
+      "fill": "tint"
+    },
+    "No Concern": {
+      "fill": "tint"
+    }
+  },
+  "icod_ageing": {
+    "ageing_after_hours": 30,
+    "stale_after_hours": 54
+  },
+  "seclabs": {
+    "labels": [
+      {
+        "name": "UNCLASSIFIED",
+        "color": "#1a9850",
+        "text_color": "#ffffff"
+      }
+    ],
+    "ceiling": "UNCLASSIFIED"
+  },
+  "daylight": {
+    "step_minutes": 10,
+    "elevations": [
+      -83.1,
+      -82.2,
+      -80.8,
+      -79.1,
+      -77.2,
+      -75.1,
+      -73.0,
+      -70.8,
+      -68.6,
+      -66.4,
+      -64.1,
+      -61.8,
+      -59.6,
+      -57.3,
+      -55.0,
+      -52.7,
+      -50.4,
+      -48.1,
+      -45.8,
+      -43.5,
+      -41.2,
+      -38.9,
+      -36.6,
+      -34.3,
+      -32.0,
+      -29.7,
+      -27.5,
+      -25.2,
+      -22.9,
+      -20.6,
+      -18.4,
+      -16.1,
+      -13.9,
+      -11.6,
+      -9.4,
+      -7.1,
+      -4.9,
+      -2.7,
+      -0.5,
+      1.7,
+      3.8,
+      6.0,
+      8.1,
+      10.3,
+      12.4,
+      14.5,
+      16.6,
+      18.6,
+      20.6,
+      22.6,
+      24.6,
+      26.5,
+      28.4,
+      30.3,
+      32.1,
+      33.8,
+      35.6,
+      37.2,
+      38.8,
+      40.3,
+      41.8,
+      43.2,
+      44.4,
+      45.6,
+      46.7,
+      47.7,
+      48.5,
+      49.2,
+      49.8,
+      50.2,
+      50.5,
+      50.6,
+      50.6,
+      50.4,
+      50.1,
+      49.7,
+      49.0,
+      48.3,
+      47.4,
+      46.5,
+      45.4,
+      44.2,
+      42.9,
+      41.5,
+      40.0,
+      38.5,
+      36.8,
+      35.2,
+      33.4,
+      31.7,
+      29.8,
+      28.0,
+      26.1,
+      24.1,
+      22.2,
+      20.2,
+      18.1,
+      16.1,
+      14.0,
+      11.9,
+      9.8,
+      7.7,
+      5.5,
+      3.3,
+      1.2,
+      -1.0,
+      -3.2,
+      -5.4,
+      -7.7,
+      -9.9,
+      -12.1,
+      -14.4,
+      -16.6,
+      -18.9,
+      -21.1,
+      -23.4,
+      -25.7,
+      -28.0,
+      -30.3,
+      -32.5,
+      -34.8,
+      -37.1,
+      -39.4,
+      -41.7,
+      -44.0,
+      -46.3,
+      -48.6,
+      -50.9,
+      -53.2,
+      -55.5,
+      -57.8,
+      -60.1,
+      -62.3,
+      -64.6,
+      -66.9,
+      -69.1,
+      -71.3,
+      -73.4,
+      -75.6,
+      -77.6,
+      -79.5,
+      -81.1,
+      -82.4,
+      -83.1,
+      -83.0
+    ],
+    "sun": {
+      "dawn": "2026-12-12T05:55:08Z",
+      "sunrise": "2026-12-12T06:18:33Z",
+      "sunset": "2026-12-12T17:29:08Z",
+      "dusk": "2026-12-12T17:52:33Z"
+    }
+  },
+  "markers": [],
+  "banners": [],
+  "label": "Abstracted Sync Matrix",
+  "rules": {
+    "Aqua MODIS": {
+      "min_elevation": 25,
+      "group": "IR"
+    },
+    "NOAA-20 VIIRS": {
+      "min_elevation": 20,
+      "group": "IR"
+    },
+    "NOAA-21 VIIRS": {
+      "min_elevation": 20,
+      "group": "IR"
+    },
+    "S-NPP VIIRS": {
+      "min_elevation": 20,
+      "group": "IR"
+    },
+    "Sentinel-3 SLSTR": {
+      "min_elevation": 45,
+      "group": "IR"
+    },
+    "Terra MODIS": {
+      "min_elevation": 25,
+      "group": "IR"
+    }
+  },
+  "rules_metadata": {
+    "rules_hash": "51c6d44fc23c",
+    "catalogue_version": "2026.11.04"
+  }
+}

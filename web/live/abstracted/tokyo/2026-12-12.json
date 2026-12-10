@@ -1,0 +1,2823 @@
+{
+  "version": 1,
+  "title": "Abstracted Sync Matrix",
+  "subtitle": "Tokyo \u00b7 12 December 2026",
+  "icod": "2026-12-10T20:50:48Z",
+  "icod_source": "celestrak",
+  "source": "Predicted passes from Celestrak orbits (celestrak-2026-12-10T2050Z.json), computed with Skyfield",
+  "provenance": {
+    "all": {
+      "source": "Predicted passes from Celestrak orbits (celestrak-2026-12-10T2050Z.json), computed with Skyfield",
+      "icod": "2026-12-10T20:50:48Z",
+      "icod_source": "celestrak"
+    },
+    "EO": {
+      "source": "Predicted passes from Celestrak orbits (celestrak-2026-12-10T2050Z.json), computed with Skyfield",
+      "icod": "2026-12-10T20:50:48Z",
+      "icod_source": "celestrak",
+      "notes": "9 predicted passes from 8 of 15 configured satellites"
+    },
+    "SAR": {
+      "source": "Predicted passes from Celestrak orbits (celestrak-2026-12-10T2050Z.json), computed with Skyfield",
+      "icod": "2026-12-10T20:50:48Z",
+      "icod_source": "celestrak",
+      "notes": "14 predicted passes from 10 of 12 configured satellites"
+    },
+    "RF": {
+      "source": "Predicted passes from Celestrak orbits (celestrak-2026-12-10T2050Z.json), computed with Skyfield",
+      "icod": "2026-12-10T20:50:48Z",
+      "icod_source": "celestrak",
+      "notes": "78 predicted passes from 33 of 33 configured satellites"
+    }
+  },
+  "generated": "2026-12-10T20:53:37Z",
+  "locality": {
+    "id": "tokyo",
+    "name": "Tokyo",
+    "lon": 139.6917,
+    "lat": 35.6895,
+    "timezone": "Asia/Tokyo",
+    "point": "POINT(139.6917 35.6895)"
+  },
+  "window": {
+    "start": "2026-12-12T00:00:00Z",
+    "end": "2026-12-13T00:00:00Z",
+    "tick_minutes": 30
+  },
+  "groups": [
+    {
+      "id": "EO",
+      "label": "EO",
+      "color": "#08519c",
+      "tint": "#c6dbef",
+      "rows": [
+        {
+          "id": "GeoEye-1",
+          "label": "GeoEye-1"
+        },
+        {
+          "id": "Legion-1",
+          "label": "Legion-1"
+        },
+        {
+          "id": "Legion-2",
+          "label": "Legion-2"
+        },
+        {
+          "id": "Legion-3",
+          "label": "Legion-3"
+        },
+        {
+          "id": "Legion-4",
+          "label": "Legion-4"
+        },
+        {
+          "id": "Legion-5",
+          "label": "Legion-5"
+        },
+        {
+          "id": "Legion-6",
+          "label": "Legion-6"
+        },
+        {
+          "id": "Sentinel-2",
+          "label": "Sentinel-2"
+        },
+        {
+          "id": "Sentinel-3 OLCI",
+          "label": "Sentinel-3 OLCI"
+        },
+        {
+          "id": "WorldView-1",
+          "label": "WorldView-1"
+        },
+        {
+          "id": "WorldView-2",
+          "label": "WorldView-2"
+        },
+        {
+          "id": "WorldView-3",
+          "label": "WorldView-3"
+        }
+      ]
+    },
+    {
+      "id": "SAR",
+      "label": "SAR",
+      "color": "#525252",
+      "tint": "#d9d9d9",
+      "rows": [
+        {
+          "id": "Capella-11",
+          "label": "Capella-11"
+        },
+        {
+          "id": "Capella-13",
+          "label": "Capella-13"
+        },
+        {
+          "id": "Capella-14",
+          "label": "Capella-14"
+        },
+        {
+          "id": "Capella-15",
+          "label": "Capella-15"
+        },
+        {
+          "id": "Capella-16",
+          "label": "Capella-16"
+        },
+        {
+          "id": "Capella-17",
+          "label": "Capella-17"
+        },
+        {
+          "id": "Capella-18",
+          "label": "Capella-18"
+        },
+        {
+          "id": "Capella-19",
+          "label": "Capella-19"
+        },
+        {
+          "id": "Capella-20",
+          "label": "Capella-20"
+        },
+        {
+          "id": "Sentinel-1",
+          "label": "Sentinel-1"
+        }
+      ]
+    },
+    {
+      "id": "RF",
+      "label": "RF",
+      "color": "#238b45",
+      "tint": "#c7e9c0",
+      "rows": [
+        {
+          "id": "HE360 Cluster 1",
+          "label": "HE360 Cluster 1"
+        },
+        {
+          "id": "HE360 Cluster 2",
+          "label": "HE360 Cluster 2"
+        },
+        {
+          "id": "HE360 Cluster 3",
+          "label": "HE360 Cluster 3"
+        },
+        {
+          "id": "HE360 Cluster 5",
+          "label": "HE360 Cluster 5"
+        },
+        {
+          "id": "HE360 Cluster 6",
+          "label": "HE360 Cluster 6"
+        },
+        {
+          "id": "HE360 Cluster 7",
+          "label": "HE360 Cluster 7"
+        },
+        {
+          "id": "HE360 Cluster 8",
+          "label": "HE360 Cluster 8"
+        },
+        {
+          "id": "HE360 Cluster 9",
+          "label": "HE360 Cluster 9"
+        },
+        {
+          "id": "HE360 Cluster 10",
+          "label": "HE360 Cluster 10"
+        },
+        {
+          "id": "HE360 Cluster 11",
+          "label": "HE360 Cluster 11"
+        },
+        {
+          "id": "HE360 Cluster 12",
+          "label": "HE360 Cluster 12"
+        },
+        {
+          "id": "HE360 Cluster 13",
+          "label": "HE360 Cluster 13"
+        },
+        {
+          "id": "HE360 Cluster 14",
+          "label": "HE360 Cluster 14"
+        },
+        {
+          "id": "HE360 Cluster 15",
+          "label": "HE360 Cluster 15"
+        },
+        {
+          "id": "HE360 Cluster 16",
+          "label": "HE360 Cluster 16"
+        },
+        {
+          "id": "BRO-5",
+          "label": "BRO-5"
+        },
+        {
+          "id": "BRO-6",
+          "label": "BRO-6"
+        },
+        {
+          "id": "BRO-8",
+          "label": "BRO-8"
+        },
+        {
+          "id": "BRO-11",
+          "label": "BRO-11"
+        },
+        {
+          "id": "BRO-12",
+          "label": "BRO-12"
+        },
+        {
+          "id": "BRO-13",
+          "label": "BRO-13"
+        },
+        {
+          "id": "BRO-14",
+          "label": "BRO-14"
+        },
+        {
+          "id": "BRO-15",
+          "label": "BRO-15"
+        },
+        {
+          "id": "BRO-16",
+          "label": "BRO-16"
+        },
+        {
+          "id": "BRO-17",
+          "label": "BRO-17"
+        },
+        {
+          "id": "BRO-18",
+          "label": "BRO-18"
+        },
+        {
+          "id": "BRO-19",
+          "label": "BRO-19"
+        },
+        {
+          "id": "BRO-20",
+          "label": "BRO-20"
+        },
+        {
+          "id": "BRO-21",
+          "label": "BRO-21"
+        },
+        {
+          "id": "BRO-22",
+          "label": "BRO-22"
+        },
+        {
+          "id": "BRO-23",
+          "label": "BRO-23"
+        },
+        {
+          "id": "BRO-31",
+          "label": "BRO-31"
+        },
+        {
+          "id": "BRO-32",
+          "label": "BRO-32"
+        }
+      ]
+    }
+  ],
+  "grouping": "Phenomenology",
+  "alt_groupings": [
+    {
+      "id": "provider",
+      "label": "Provider",
+      "groups": [
+        {
+          "id": "Capella",
+          "label": "Capella",
+          "color": "#525252",
+          "tint": "#d9d9d9",
+          "rows": [
+            {
+              "id": "Capella-11",
+              "label": "Capella-11"
+            },
+            {
+              "id": "Capella-13",
+              "label": "Capella-13"
+            },
+            {
+              "id": "Capella-14",
+              "label": "Capella-14"
+            },
+            {
+              "id": "Capella-15",
+              "label": "Capella-15"
+            },
+            {
+              "id": "Capella-16",
+              "label": "Capella-16"
+            },
+            {
+              "id": "Capella-17",
+              "label": "Capella-17"
+            },
+            {
+              "id": "Capella-18",
+              "label": "Capella-18"
+            },
+            {
+              "id": "Capella-19",
+              "label": "Capella-19"
+            },
+            {
+              "id": "Capella-20",
+              "label": "Capella-20"
+            }
+          ]
+        },
+        {
+          "id": "Copernicus",
+          "label": "Copernicus",
+          "color": "#08519c",
+          "tint": "#c6dbef",
+          "rows": [
+            {
+              "id": "Sentinel-1",
+              "label": "Sentinel-1"
+            },
+            {
+              "id": "Sentinel-2",
+              "label": "Sentinel-2"
+            },
+            {
+              "id": "Sentinel-3 OLCI",
+              "label": "Sentinel-3 OLCI"
+            }
+          ]
+        },
+        {
+          "id": "HawkEye 360",
+          "label": "HawkEye 360",
+          "color": "#238b45",
+          "tint": "#c7e9c0",
+          "rows": [
+            {
+              "id": "HE360 Cluster 1",
+              "label": "HE360 Cluster 1"
+            },
+            {
+              "id": "HE360 Cluster 2",
+              "label": "HE360 Cluster 2"
+            },
+            {
+              "id": "HE360 Cluster 3",
+              "label": "HE360 Cluster 3"
+            },
+            {
+              "id": "HE360 Cluster 5",
+              "label": "HE360 Cluster 5"
+            },
+            {
+              "id": "HE360 Cluster 6",
+              "label": "HE360 Cluster 6"
+            },
+            {
+              "id": "HE360 Cluster 7",
+              "label": "HE360 Cluster 7"
+            },
+            {
+              "id": "HE360 Cluster 8",
+              "label": "HE360 Cluster 8"
+            },
+            {
+              "id": "HE360 Cluster 9",
+              "label": "HE360 Cluster 9"
+            },
+            {
+              "id": "HE360 Cluster 10",
+              "label": "HE360 Cluster 10"
+            },
+            {
+              "id": "HE360 Cluster 11",
+              "label": "HE360 Cluster 11"
+            },
+            {
+              "id": "HE360 Cluster 12",
+              "label": "HE360 Cluster 12"
+            },
+            {
+              "id": "HE360 Cluster 13",
+              "label": "HE360 Cluster 13"
+            },
+            {
+              "id": "HE360 Cluster 14",
+              "label": "HE360 Cluster 14"
+            },
+            {
+              "id": "HE360 Cluster 15",
+              "label": "HE360 Cluster 15"
+            },
+            {
+              "id": "HE360 Cluster 16",
+              "label": "HE360 Cluster 16"
+            }
+          ]
+        },
+        {
+          "id": "Unseenlabs",
+          "label": "Unseenlabs",
+          "color": "#d94801",
+          "tint": "#fdd0a2",
+          "rows": [
+            {
+              "id": "BRO-5",
+              "label": "BRO-5"
+            },
+            {
+              "id": "BRO-6",
+              "label": "BRO-6"
+            },
+            {
+              "id": "BRO-8",
+              "label": "BRO-8"
+            },
+            {
+              "id": "BRO-11",
+              "label": "BRO-11"
+            },
+            {
+              "id": "BRO-12",
+              "label": "BRO-12"
+            },
+            {
+              "id": "BRO-13",
+              "label": "BRO-13"
+            },
+            {
+              "id": "BRO-14",
+              "label": "BRO-14"
+            },
+            {
+              "id": "BRO-15",
+              "label": "BRO-15"
+            },
+            {
+              "id": "BRO-16",
+              "label": "BRO-16"
+            },
+            {
+              "id": "BRO-17",
+              "label": "BRO-17"
+            },
+            {
+              "id": "BRO-18",
+              "label": "BRO-18"
+            },
+            {
+              "id": "BRO-19",
+              "label": "BRO-19"
+            },
+            {
+              "id": "BRO-20",
+              "label": "BRO-20"
+            },
+            {
+              "id": "BRO-21",
+              "label": "BRO-21"
+            },
+            {
+              "id": "BRO-22",
+              "label": "BRO-22"
+            },
+            {
+              "id": "BRO-23",
+              "label": "BRO-23"
+            },
+            {
+              "id": "BRO-31",
+              "label": "BRO-31"
+            },
+            {
+              "id": "BRO-32",
+              "label": "BRO-32"
+            }
+          ]
+        },
+        {
+          "id": "Vantor",
+          "label": "Vantor",
+          "color": "#6a51a3",
+          "tint": "#dadaeb",
+          "rows": [
+            {
+              "id": "GeoEye-1",
+              "label": "GeoEye-1"
+            },
+            {
+              "id": "Legion-1",
+              "label": "Legion-1"
+            },
+            {
+              "id": "Legion-2",
+              "label": "Legion-2"
+            },
+            {
+              "id": "Legion-3",
+              "label": "Legion-3"
+            },
+            {
+              "id": "Legion-4",
+              "label": "Legion-4"
+            },
+            {
+              "id": "Legion-5",
+              "label": "Legion-5"
+            },
+            {
+              "id": "Legion-6",
+              "label": "Legion-6"
+            },
+            {
+              "id": "WorldView-1",
+              "label": "WorldView-1"
+            },
+            {
+              "id": "WorldView-2",
+              "label": "WorldView-2"
+            },
+            {
+              "id": "WorldView-3",
+              "label": "WorldView-3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "row": "HE360 Cluster 2",
+      "start": "2026-12-12T00:05:07Z",
+      "end": "2026-12-12T00:07:38Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 2-47505-0006Z",
+      "norad": 47505,
+      "label": "HAWK-2A pass",
+      "notes": "Highest 25\u00b0 at 0006Z (sun 22\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 47505, epoch 2026-12-10 02:09Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T00:06:22Z",
+        "elevation": 24.9,
+        "azimuth": 287.5,
+        "sun_elevation": 21.6,
+        "sun_azimuth": 143.4
+      }
+    },
+    {
+      "row": "HE360 Cluster 7",
+      "start": "2026-12-12T00:33:38Z",
+      "end": "2026-12-12T00:37:42Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 7-56191-0035Z",
+      "norad": 56191,
+      "label": "HAWK-7A pass",
+      "notes": "Highest 39\u00b0 at 0035Z (sun 25\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 56191, epoch 2026-12-10 15:27Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T00:35:40Z",
+        "elevation": 39.4,
+        "azimuth": 261.6,
+        "sun_elevation": 24.8,
+        "sun_azimuth": 149.8
+      }
+    },
+    {
+      "row": "HE360 Cluster 15",
+      "start": "2026-12-12T00:35:35Z",
+      "end": "2026-12-12T00:40:56Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 15-101119-0038Z",
+      "norad": 101119,
+      "label": "HAWK-15A pass",
+      "notes": "Highest 47\u00b0 at 0038Z (sun 25\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 101119, epoch 2026-12-10 14:26Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T00:38:16Z",
+        "elevation": 46.9,
+        "azimuth": 39.3,
+        "sun_elevation": 25.1,
+        "sun_azimuth": 150.4
+      }
+    },
+    {
+      "row": "BRO-23",
+      "start": "2026-12-12T00:38:16Z",
+      "end": "2026-12-12T00:41:32Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-23-100885-0039Z",
+      "norad": 100885,
+      "label": "BRO-23 pass",
+      "notes": "Highest 27\u00b0 at 0039Z (sun 25\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 100885, epoch 2026-12-10 14:47Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T00:39:55Z",
+        "elevation": 27.5,
+        "azimuth": 96.8,
+        "sun_elevation": 25.3,
+        "sun_azimuth": 150.8
+      }
+    },
+    {
+      "row": "BRO-20",
+      "start": "2026-12-12T00:39:56Z",
+      "end": "2026-12-12T00:42:27Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-20-66674-0041Z",
+      "norad": 66674,
+      "label": "BRO-20 pass",
+      "notes": "Highest 24\u00b0 at 0041Z (sun 25\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 66674, epoch 2026-12-10 10:06Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T00:41:11Z",
+        "elevation": 24.0,
+        "azimuth": 96.2,
+        "sun_elevation": 25.4,
+        "sun_azimuth": 151.0
+      }
+    },
+    {
+      "row": "HE360 Cluster 8",
+      "start": "2026-12-12T00:42:17Z",
+      "end": "2026-12-12T00:45:13Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 8-59443-0043Z",
+      "norad": 59443,
+      "label": "HAWK-8A pass",
+      "notes": "Highest 24\u00b0 at 0043Z (sun 26\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59443, epoch 2026-12-10 08:08Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T00:43:45Z",
+        "elevation": 24.1,
+        "azimuth": 223.1,
+        "sun_elevation": 25.7,
+        "sun_azimuth": 151.6
+      }
+    },
+    {
+      "row": "BRO-22",
+      "start": "2026-12-12T00:43:04Z",
+      "end": "2026-12-12T00:48:38Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-22-69504-0045Z",
+      "norad": 69504,
+      "label": "BRO-22 pass",
+      "notes": "Highest 81\u00b0 at 0045Z (sun 26\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 69504, epoch 2026-12-10 14:30Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T00:45:51Z",
+        "elevation": 81.1,
+        "azimuth": 101.6,
+        "sun_elevation": 25.9,
+        "sun_azimuth": 152.1
+      }
+    },
+    {
+      "row": "BRO-14",
+      "start": "2026-12-12T00:46:53Z",
+      "end": "2026-12-12T00:49:31Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-14-60551-0048Z",
+      "norad": 60551,
+      "label": "BRO-14 pass",
+      "notes": "Highest 23\u00b0 at 0048Z (sun 26\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 60551, epoch 2026-12-10 03:13Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T00:48:12Z",
+        "elevation": 23.5,
+        "azimuth": 95.7,
+        "sun_elevation": 26.1,
+        "sun_azimuth": 152.7
+      }
+    },
+    {
+      "row": "BRO-32",
+      "start": "2026-12-12T01:00:51Z",
+      "end": "2026-12-12T01:05:41Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-32-100916-0103Z",
+      "norad": 100916,
+      "label": "BRO-32 pass",
+      "notes": "Highest 57\u00b0 at 0103Z (sun 27\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 100916, epoch 2026-12-10 10:26Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T01:03:17Z",
+        "elevation": 57.0,
+        "azimuth": 100.2,
+        "sun_elevation": 27.4,
+        "sun_azimuth": 156.3
+      }
+    },
+    {
+      "row": "BRO-21",
+      "start": "2026-12-12T01:08:24Z",
+      "end": "2026-12-12T01:13:12Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-21-69007-0110Z",
+      "norad": 69007,
+      "label": "BRO-21 pass",
+      "notes": "Highest 64\u00b0 at 0110Z (sun 28\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 69007, epoch 2026-12-10 12:44Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T01:10:48Z",
+        "elevation": 63.8,
+        "azimuth": 259.5,
+        "sun_elevation": 28.0,
+        "sun_azimuth": 158.1
+      }
+    },
+    {
+      "row": "WorldView-2",
+      "start": "2026-12-12T01:17:43Z",
+      "end": "2026-12-12T01:21:19Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "WorldView-2-35946-0119Z",
+      "norad": 35946,
+      "label": "WORLDVIEW-2 (WV-2) pass",
+      "notes": "Highest 70\u00b0 at 0119Z (sun 29\u00b0). Threshold 40\u00b0. Orbit: Celestrak NORAD 35946, epoch 2026-12-10 13:34Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T01:19:31Z",
+        "elevation": 69.8,
+        "azimuth": 101.9,
+        "sun_elevation": 28.6,
+        "sun_azimuth": 160.3
+      }
+    },
+    {
+      "row": "BRO-8",
+      "start": "2026-12-12T01:32:41Z",
+      "end": "2026-12-12T01:36:12Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-8-55011-0134Z",
+      "norad": 55011,
+      "label": "BRO-8 pass",
+      "notes": "Highest 47\u00b0 at 0134Z (sun 30\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 55011, epoch 2026-12-10 15:09Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T01:34:27Z",
+        "elevation": 46.7,
+        "azimuth": 284.1,
+        "sun_elevation": 29.5,
+        "sun_azimuth": 164.0
+      }
+    },
+    {
+      "row": "BRO-11",
+      "start": "2026-12-12T01:33:54Z",
+      "end": "2026-12-12T01:38:37Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-11-58264-0136Z",
+      "norad": 58264,
+      "label": "BRO-11 pass",
+      "notes": "Highest 68\u00b0 at 0136Z (sun 30\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 58264, epoch 2026-12-10 14:24Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T01:36:16Z",
+        "elevation": 67.9,
+        "azimuth": 100.7,
+        "sun_elevation": 29.6,
+        "sun_azimuth": 164.5
+      }
+    },
+    {
+      "row": "BRO-31",
+      "start": "2026-12-12T01:36:33Z",
+      "end": "2026-12-12T01:41:24Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-31-69896-0138Z",
+      "norad": 69896,
+      "label": "BRO-31 pass",
+      "notes": "Highest 40\u00b0 at 0138Z (sun 30\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 69896, epoch 2026-12-10 14:05Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T01:38:58Z",
+        "elevation": 39.6,
+        "azimuth": 261.5,
+        "sun_elevation": 29.8,
+        "sun_azimuth": 165.2
+      }
+    },
+    {
+      "row": "BRO-17",
+      "start": "2026-12-12T01:36:42Z",
+      "end": "2026-12-12T01:41:20Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-17-66672-0139Z",
+      "norad": 66672,
+      "label": "BRO-17 pass",
+      "notes": "Highest 51\u00b0 at 0139Z (sun 30\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 66672, epoch 2026-12-10 04:45Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T01:39:01Z",
+        "elevation": 50.5,
+        "azimuth": 284.6,
+        "sun_elevation": 29.8,
+        "sun_azimuth": 165.2
+      }
+    },
+    {
+      "row": "Sentinel-2",
+      "start": "2026-12-12T01:37:00Z",
+      "end": "2026-12-12T01:37:44Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Sentinel-2-42063-0137Z",
+      "norad": 42063,
+      "label": "SENTINEL-2B pass",
+      "notes": "Highest 88\u00b0 at 0137Z (sun 30\u00b0). Threshold 78\u00b0. Orbit: Celestrak NORAD 42063, epoch 2026-12-10 15:23Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T01:37:22Z",
+        "elevation": 87.7,
+        "azimuth": 284.9,
+        "sun_elevation": 29.7,
+        "sun_azimuth": 164.8
+      }
+    },
+    {
+      "row": "WorldView-3",
+      "start": "2026-12-12T01:37:44Z",
+      "end": "2026-12-12T01:40:44Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "WorldView-3-40115-0139Z",
+      "norad": 40115,
+      "label": "WORLDVIEW-3 (WV-3) pass",
+      "notes": "Highest 79\u00b0 at 0139Z (sun 30\u00b0). Threshold 40\u00b0. Orbit: Celestrak NORAD 40115, epoch 2026-12-10 15:02Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T01:39:14Z",
+        "elevation": 78.5,
+        "azimuth": 283.1,
+        "sun_elevation": 29.8,
+        "sun_azimuth": 165.3
+      }
+    },
+    {
+      "row": "GeoEye-1",
+      "start": "2026-12-12T01:38:58Z",
+      "end": "2026-12-12T01:42:13Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "GeoEye-1-33331-0140Z",
+      "norad": 33331,
+      "label": "GEOEYE 1 pass",
+      "notes": "Highest 74\u00b0 at 0140Z (sun 30\u00b0). Threshold 40\u00b0. Orbit: Celestrak NORAD 33331, epoch 2026-12-10 12:57Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T01:40:36Z",
+        "elevation": 73.8,
+        "azimuth": 284.3,
+        "sun_elevation": 29.9,
+        "sun_azimuth": 165.6
+      }
+    },
+    {
+      "row": "BRO-15",
+      "start": "2026-12-12T01:57:43Z",
+      "end": "2026-12-12T02:02:26Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-15-60553-0200Z",
+      "norad": 60553,
+      "label": "BRO-15 pass",
+      "notes": "Highest 39\u00b0 at 0200Z (sun 31\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 60553, epoch 2026-12-10 04:25Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T02:00:05Z",
+        "elevation": 38.9,
+        "azimuth": 286.7,
+        "sun_elevation": 30.7,
+        "sun_azimuth": 170.7
+      }
+    },
+    {
+      "row": "Legion-1",
+      "start": "2026-12-12T01:58:38Z",
+      "end": "2026-12-12T02:00:49Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Legion-1-59625-0159Z",
+      "norad": 59625,
+      "label": "LEGION 1 pass",
+      "notes": "Highest 60\u00b0 at 0159Z (sun 31\u00b0). Threshold 40\u00b0. Orbit: Celestrak NORAD 59625, epoch 2026-12-10 12:57Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T01:59:44Z",
+        "elevation": 59.8,
+        "azimuth": 284.2,
+        "sun_elevation": 30.7,
+        "sun_azimuth": 170.6
+      }
+    },
+    {
+      "row": "HE360 Cluster 10",
+      "start": "2026-12-12T02:13:53Z",
+      "end": "2026-12-12T02:17:27Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 10-60540-0215Z",
+      "norad": 60540,
+      "label": "HAWK-10A pass",
+      "notes": "Highest 28\u00b0 at 0215Z (sun 31\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 60540, epoch 2026-12-10 04:42Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T02:15:40Z",
+        "elevation": 27.6,
+        "azimuth": 288.7,
+        "sun_elevation": 31.1,
+        "sun_azimuth": 174.9
+      }
+    },
+    {
+      "row": "HE360 Cluster 15",
+      "start": "2026-12-12T02:17:20Z",
+      "end": "2026-12-12T02:18:54Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 15-101119-0218Z",
+      "norad": 101119,
+      "label": "HAWK-15A pass",
+      "notes": "Highest 21\u00b0 at 0218Z (sun 31\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 101119, epoch 2026-12-10 14:26Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T02:18:07Z",
+        "elevation": 21.0,
+        "azimuth": 234.0,
+        "sun_elevation": 31.1,
+        "sun_azimuth": 175.5
+      }
+    },
+    {
+      "row": "BRO-14",
+      "start": "2026-12-12T02:22:15Z",
+      "end": "2026-12-12T02:24:26Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-14-60551-0223Z",
+      "norad": 60551,
+      "label": "BRO-14 pass",
+      "notes": "Highest 22\u00b0 at 0223Z (sun 31\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 60551, epoch 2026-12-10 03:13Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T02:23:21Z",
+        "elevation": 22.3,
+        "azimuth": 290.0,
+        "sun_elevation": 31.2,
+        "sun_azimuth": 176.9
+      }
+    },
+    {
+      "row": "BRO-16",
+      "start": "2026-12-12T02:41:37Z",
+      "end": "2026-12-12T02:42:50Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-16-62654-0242Z",
+      "norad": 62654,
+      "label": "BRO-16 pass",
+      "notes": "Highest 21\u00b0 at 0242Z (sun 31\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 62654, epoch 2026-12-10 04:25Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T02:42:14Z",
+        "elevation": 20.9,
+        "azimuth": 288.9,
+        "sun_elevation": 31.2,
+        "sun_azimuth": 182.0
+      }
+    },
+    {
+      "row": "BRO-6",
+      "start": "2026-12-12T03:01:55Z",
+      "end": "2026-12-12T03:05:34Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-6-52422-0303Z",
+      "norad": 52422,
+      "label": "BRO-6 pass",
+      "notes": "Highest 71\u00b0 at 0303Z (sun 31\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 52422, epoch 2026-12-10 13:42Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T03:03:45Z",
+        "elevation": 70.7,
+        "azimuth": 100.9,
+        "sun_elevation": 30.8,
+        "sun_azimuth": 187.8
+      }
+    },
+    {
+      "row": "Legion-3",
+      "start": "2026-12-12T03:54:48Z",
+      "end": "2026-12-12T03:56:16Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Legion-3-60452-0355Z",
+      "norad": 60452,
+      "label": "LEGION 3 pass",
+      "notes": "Highest 45\u00b0 at 0355Z (sun 28\u00b0). Threshold 40\u00b0. Orbit: Celestrak NORAD 60452, epoch 2026-12-10 13:27Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T03:55:32Z",
+        "elevation": 45.4,
+        "azimuth": 24.0,
+        "sun_elevation": 28.2,
+        "sun_azimuth": 201.1
+      }
+    },
+    {
+      "row": "BRO-18",
+      "start": "2026-12-12T04:20:59Z",
+      "end": "2026-12-12T04:25:51Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-18-64550-0423Z",
+      "norad": 64550,
+      "label": "BRO-18 pass",
+      "notes": "Highest 80\u00b0 at 0423Z (sun 26\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 64550, epoch 2026-12-10 13:55Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T04:23:25Z",
+        "elevation": 80.0,
+        "azimuth": 283.0,
+        "sun_elevation": 25.9,
+        "sun_azimuth": 207.8
+      }
+    },
+    {
+      "row": "Capella-11",
+      "start": "2026-12-12T04:21:22Z",
+      "end": "2026-12-12T04:21:34Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-11-57693-0421Z",
+      "norad": 57693,
+      "label": "CAPELLA-11 (ACADIA-1) pass",
+      "notes": "Highest 35\u00b0 at 0421Z (sun 26\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 57693, epoch 2026-12-09 17:52Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T04:21:28Z",
+        "elevation": 35.1,
+        "azimuth": 231.0,
+        "sun_elevation": 26.0,
+        "sun_azimuth": 207.4
+      }
+    },
+    {
+      "row": "Capella-17",
+      "start": "2026-12-12T04:38:30Z",
+      "end": "2026-12-12T04:39:57Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-17-64583-0439Z",
+      "norad": 64583,
+      "label": "CAPELLA-17 (ACADIA-7) pass",
+      "notes": "Highest 38\u00b0 at 0439Z (sun 24\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 64583, epoch 2026-12-10 06:59Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T04:39:13Z",
+        "elevation": 38.1,
+        "azimuth": 287.0,
+        "sun_elevation": 24.3,
+        "sun_azimuth": 211.4
+      }
+    },
+    {
+      "row": "BRO-19",
+      "start": "2026-12-12T04:59:47Z",
+      "end": "2026-12-12T05:04:44Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-19-68422-0502Z",
+      "norad": 68422,
+      "label": "BRO-19 pass",
+      "notes": "Highest 80\u00b0 at 0502Z (sun 22\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 68422, epoch 2026-12-10 10:12Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T05:02:15Z",
+        "elevation": 80.2,
+        "azimuth": 76.7,
+        "sun_elevation": 21.7,
+        "sun_azimuth": 216.4
+      }
+    },
+    {
+      "row": "BRO-13",
+      "start": "2026-12-12T05:04:23Z",
+      "end": "2026-12-12T05:09:12Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-13-59107-0506Z",
+      "norad": 59107,
+      "label": "BRO-13 pass",
+      "notes": "Highest 41\u00b0 at 0506Z (sun 21\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59107, epoch 2026-12-10 15:34Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T05:06:48Z",
+        "elevation": 40.8,
+        "azimuth": 99.0,
+        "sun_elevation": 21.1,
+        "sun_azimuth": 217.4
+      }
+    },
+    {
+      "row": "Legion-4",
+      "start": "2026-12-12T05:10:44Z",
+      "end": "2026-12-12T05:13:16Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Legion-4-60453-0512Z",
+      "norad": 60453,
+      "label": "LEGION 4 pass",
+      "notes": "Highest 66\u00b0 at 0512Z (sun 20\u00b0). Threshold 40\u00b0. Orbit: Celestrak NORAD 60453, epoch 2026-12-10 07:04Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T05:12:00Z",
+        "elevation": 66.1,
+        "azimuth": 332.0,
+        "sun_elevation": 20.5,
+        "sun_azimuth": 218.5
+      }
+    },
+    {
+      "row": "HE360 Cluster 14",
+      "start": "2026-12-12T05:32:25Z",
+      "end": "2026-12-12T05:36:31Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 14-68448-0534Z",
+      "norad": 68448,
+      "label": "HAWK-14A pass",
+      "notes": "Highest 36\u00b0 at 0534Z (sun 17\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 68448, epoch 2026-12-10 10:44Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T05:34:28Z",
+        "elevation": 35.9,
+        "azimuth": 261.8,
+        "sun_elevation": 17.5,
+        "sun_azimuth": 222.9
+      }
+    },
+    {
+      "row": "BRO-12",
+      "start": "2026-12-12T05:52:50Z",
+      "end": "2026-12-12T05:57:51Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-12-59108-0555Z",
+      "norad": 59108,
+      "label": "BRO-12 pass",
+      "notes": "Highest 46\u00b0 at 0555Z (sun 14\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59108, epoch 2026-12-10 14:47Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T05:55:21Z",
+        "elevation": 46.3,
+        "azimuth": 285.9,
+        "sun_elevation": 14.5,
+        "sun_azimuth": 226.8
+      }
+    },
+    {
+      "row": "Capella-19",
+      "start": "2026-12-12T07:11:16Z",
+      "end": "2026-12-12T07:13:07Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-19-67384-0712Z",
+      "norad": 67384,
+      "label": "CAPELLA-19 (ACADIA-9) pass",
+      "notes": "Highest 40\u00b0 at 0712Z (sun 2\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 67384, epoch 2026-12-10 11:25Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T07:12:11Z",
+        "elevation": 40.1,
+        "azimuth": 73.2,
+        "sun_elevation": 2.0,
+        "sun_azimuth": 239.5
+      }
+    },
+    {
+      "row": "HE360 Cluster 13",
+      "start": "2026-12-12T07:12:54Z",
+      "end": "2026-12-12T07:16:28Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 13-67392-0714Z",
+      "norad": 67392,
+      "label": "HAWK-13A pass",
+      "notes": "Highest 31\u00b0 at 0714Z (sun 2\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 67392, epoch 2026-12-10 10:51Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T07:14:41Z",
+        "elevation": 30.6,
+        "azimuth": 72.9,
+        "sun_elevation": 1.6,
+        "sun_azimuth": 239.8
+      }
+    },
+    {
+      "row": "Capella-18",
+      "start": "2026-12-12T07:24:59Z",
+      "end": "2026-12-12T07:28:09Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-18-67385-0726Z",
+      "norad": 67385,
+      "label": "CAPELLA-18 (ACADIA-8) pass",
+      "notes": "Highest 59\u00b0 at 0726Z (sun -1\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 67385, epoch 2026-12-10 11:39Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T07:26:34Z",
+        "elevation": 59.4,
+        "azimuth": 75.1,
+        "sun_elevation": -0.5,
+        "sun_azimuth": 241.6
+      }
+    },
+    {
+      "row": "HE360 Cluster 5",
+      "start": "2026-12-12T07:52:47Z",
+      "end": "2026-12-12T07:56:25Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 5-52757-0754Z",
+      "norad": 52757,
+      "label": "HAWK-5A pass",
+      "notes": "Highest 46\u00b0 at 0754Z (sun -6\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 52757, epoch 2026-12-10 10:34Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T07:54:36Z",
+        "elevation": 46.4,
+        "azimuth": 100.0,
+        "sun_elevation": -5.6,
+        "sun_azimuth": 245.5
+      }
+    },
+    {
+      "row": "HE360 Cluster 12",
+      "start": "2026-12-12T07:56:18Z",
+      "end": "2026-12-12T08:01:21Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 12-64623-0758Z",
+      "norad": 64623,
+      "label": "HAWK-12A pass",
+      "notes": "Highest 83\u00b0 at 0758Z (sun -6\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 64623, epoch 2026-12-10 11:33Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T07:58:49Z",
+        "elevation": 83.4,
+        "azimuth": 77.8,
+        "sun_elevation": -6.4,
+        "sun_azimuth": 246.1
+      }
+    },
+    {
+      "row": "Sentinel-1",
+      "start": "2026-12-12T08:32:02Z",
+      "end": "2026-12-12T08:34:34Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Sentinel-1-62261-0833Z",
+      "norad": 62261,
+      "label": "SENTINEL-1C pass",
+      "notes": "Highest 61\u00b0 at 0833Z (sun -13\u00b0). Threshold 44\u201361\u00b0. Orbit: Celestrak NORAD 62261, epoch 2026-12-10 13:36Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T08:33:18Z",
+        "elevation": 60.9,
+        "azimuth": 259.2,
+        "sun_elevation": -12.9,
+        "sun_azimuth": 250.7
+      }
+    },
+    {
+      "row": "HE360 Cluster 2",
+      "start": "2026-12-12T10:33:05Z",
+      "end": "2026-12-12T10:37:26Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 2-47505-1035Z",
+      "norad": 47505,
+      "label": "HAWK-2A pass",
+      "notes": "Highest 56\u00b0 at 1035Z (sun -37\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 47505, epoch 2026-12-10 02:09Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T10:35:15Z",
+        "elevation": 56.5,
+        "azimuth": 76.2,
+        "sun_elevation": -37.1,
+        "sun_azimuth": 266.4
+      }
+    },
+    {
+      "row": "HE360 Cluster 16",
+      "start": "2026-12-12T11:18:16Z",
+      "end": "2026-12-12T11:20:20Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 16-101146-1119Z",
+      "norad": 101146,
+      "label": "HAWK-16A pass",
+      "notes": "Highest 23\u00b0 at 1119Z (sun -46\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 101146, epoch 2026-12-10 12:44Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T11:19:18Z",
+        "elevation": 22.6,
+        "azimuth": 288.7,
+        "sun_elevation": -46.1,
+        "sun_azimuth": 272.8
+      }
+    },
+    {
+      "row": "BRO-22",
+      "start": "2026-12-12T11:27:57Z",
+      "end": "2026-12-12T11:31:50Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-22-69504-1129Z",
+      "norad": 69504,
+      "label": "BRO-22 pass",
+      "notes": "Highest 31\u00b0 at 1129Z (sun -48\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 69504, epoch 2026-12-10 14:30Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T11:29:53Z",
+        "elevation": 30.6,
+        "azimuth": 72.1,
+        "sun_elevation": -48.2,
+        "sun_azimuth": 274.5
+      }
+    },
+    {
+      "row": "HE360 Cluster 3",
+      "start": "2026-12-12T11:38:25Z",
+      "end": "2026-12-12T11:40:26Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 3-48957-1139Z",
+      "norad": 48957,
+      "label": "HAWK-3A pass",
+      "notes": "Highest 31\u00b0 at 1139Z (sun -50\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 48957, epoch 2026-12-10 03:47Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T11:39:25Z",
+        "elevation": 31.3,
+        "azimuth": 285.0,
+        "sun_elevation": -50.1,
+        "sun_azimuth": 276.1
+      }
+    },
+    {
+      "row": "HE360 Cluster 1",
+      "start": "2026-12-12T11:46:14Z",
+      "end": "2026-12-12T11:49:52Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 1-43765-1148Z",
+      "norad": 43765,
+      "label": "HAWK-A pass",
+      "notes": "Highest 34\u00b0 at 1148Z (sun -52\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 43765, epoch 2026-12-10 14:01Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T11:48:03Z",
+        "elevation": 33.7,
+        "azimuth": 262.1,
+        "sun_elevation": -51.9,
+        "sun_azimuth": 277.6
+      }
+    },
+    {
+      "row": "BRO-17",
+      "start": "2026-12-12T12:13:01Z",
+      "end": "2026-12-12T12:17:18Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-17-66672-1215Z",
+      "norad": 66672,
+      "label": "BRO-17 pass",
+      "notes": "Highest 40\u00b0 at 1215Z (sun -57\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 66672, epoch 2026-12-10 04:45Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T12:15:09Z",
+        "elevation": 40.0,
+        "azimuth": 74.2,
+        "sun_elevation": -57.3,
+        "sun_azimuth": 283.0
+      }
+    },
+    {
+      "row": "BRO-15",
+      "start": "2026-12-12T12:42:47Z",
+      "end": "2026-12-12T12:48:25Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-15-60553-1245Z",
+      "norad": 60553,
+      "label": "BRO-15 pass",
+      "notes": "Highest 85\u00b0 at 1245Z (sun -63\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 60553, epoch 2026-12-10 04:25Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T12:45:36Z",
+        "elevation": 84.6,
+        "azimuth": 76.5,
+        "sun_elevation": -63.2,
+        "sun_azimuth": 290.5
+      }
+    },
+    {
+      "row": "BRO-23",
+      "start": "2026-12-12T12:48:26Z",
+      "end": "2026-12-12T12:53:08Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-23-100885-1250Z",
+      "norad": 100885,
+      "label": "BRO-23 pass",
+      "notes": "Highest 51\u00b0 at 1250Z (sun -64\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 100885, epoch 2026-12-10 14:47Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T12:50:46Z",
+        "elevation": 50.5,
+        "azimuth": 260.3,
+        "sun_elevation": -64.2,
+        "sun_azimuth": 292.0
+      }
+    },
+    {
+      "row": "BRO-20",
+      "start": "2026-12-12T12:48:43Z",
+      "end": "2026-12-12T12:53:32Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-20-66674-1251Z",
+      "norad": 66674,
+      "label": "BRO-20 pass",
+      "notes": "Highest 60\u00b0 at 1251Z (sun -64\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 66674, epoch 2026-12-10 10:06Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T12:51:07Z",
+        "elevation": 60.4,
+        "azimuth": 259.6,
+        "sun_elevation": -64.2,
+        "sun_azimuth": 292.2
+      }
+    },
+    {
+      "row": "BRO-5",
+      "start": "2026-12-12T12:55:53Z",
+      "end": "2026-12-12T12:59:50Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-5-51061-1257Z",
+      "norad": 51061,
+      "label": "BRO-5 pass",
+      "notes": "Highest 66\u00b0 at 1257Z (sun -65\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 51061, epoch 2026-12-10 14:27Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T12:57:51Z",
+        "elevation": 66.3,
+        "azimuth": 76.9,
+        "sun_elevation": -65.5,
+        "sun_azimuth": 294.3
+      }
+    },
+    {
+      "row": "HE360 Cluster 10",
+      "start": "2026-12-12T12:58:19Z",
+      "end": "2026-12-12T13:03:49Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 10-60540-1301Z",
+      "norad": 60540,
+      "label": "HAWK-10A pass",
+      "notes": "Highest 67\u00b0 at 1301Z (sun -66\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 60540, epoch 2026-12-10 04:42Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T13:01:04Z",
+        "elevation": 66.8,
+        "azimuth": 259.0,
+        "sun_elevation": -66.1,
+        "sun_azimuth": 295.4
+      }
+    },
+    {
+      "row": "Capella-15",
+      "start": "2026-12-12T12:59:22Z",
+      "end": "2026-12-12T13:01:16Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-15-60544-1300Z",
+      "norad": 60544,
+      "label": "CAPELLA-15 (ACADIA-5) pass",
+      "notes": "Highest 41\u00b0 at 1300Z (sun -66\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 60544, epoch 2026-12-10 10:57Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T13:00:19Z",
+        "elevation": 40.6,
+        "azimuth": 261.4,
+        "sun_elevation": -65.9,
+        "sun_azimuth": 295.1
+      }
+    },
+    {
+      "row": "BRO-14",
+      "start": "2026-12-12T13:06:21Z",
+      "end": "2026-12-12T13:11:38Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-14-60551-1308Z",
+      "norad": 60551,
+      "label": "BRO-14 pass",
+      "notes": "Highest 51\u00b0 at 1308Z (sun -68\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 60551, epoch 2026-12-10 03:13Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T13:08:59Z",
+        "elevation": 51.0,
+        "azimuth": 260.2,
+        "sun_elevation": -67.5,
+        "sun_azimuth": 298.2
+      }
+    },
+    {
+      "row": "BRO-32",
+      "start": "2026-12-12T13:12:19Z",
+      "end": "2026-12-12T13:15:08Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-32-100916-1313Z",
+      "norad": 100916,
+      "label": "BRO-32 pass",
+      "notes": "Highest 25\u00b0 at 1313Z (sun -68\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 100916, epoch 2026-12-10 10:26Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T13:13:43Z",
+        "elevation": 25.1,
+        "azimuth": 263.6,
+        "sun_elevation": -68.4,
+        "sun_azimuth": 300.0
+      }
+    },
+    {
+      "row": "BRO-16",
+      "start": "2026-12-12T13:13:29Z",
+      "end": "2026-12-12T13:18:18Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-16-62654-1315Z",
+      "norad": 62654,
+      "label": "BRO-16 pass",
+      "notes": "Highest 86\u00b0 at 1315Z (sun -69\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 62654, epoch 2026-12-10 04:25Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T13:15:53Z",
+        "elevation": 85.5,
+        "azimuth": 257.7,
+        "sun_elevation": -68.7,
+        "sun_azimuth": 300.9
+      }
+    },
+    {
+      "row": "BRO-31",
+      "start": "2026-12-12T13:22:02Z",
+      "end": "2026-12-12T13:26:42Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-31-69896-1324Z",
+      "norad": 69896,
+      "label": "BRO-31 pass",
+      "notes": "Highest 36\u00b0 at 1324Z (sun -70\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 69896, epoch 2026-12-10 14:05Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T13:24:22Z",
+        "elevation": 35.6,
+        "azimuth": 98.0,
+        "sun_elevation": -70.2,
+        "sun_azimuth": 304.7
+      }
+    },
+    {
+      "row": "HE360 Cluster 7",
+      "start": "2026-12-12T13:36:41Z",
+      "end": "2026-12-12T13:38:13Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 7-56191-1337Z",
+      "norad": 56191,
+      "label": "HAWK-7A pass",
+      "notes": "Highest 21\u00b0 at 1337Z (sun -72\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 56191, epoch 2026-12-10 15:27Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T13:37:27Z",
+        "elevation": 21.5,
+        "azimuth": 288.5,
+        "sun_elevation": -72.3,
+        "sun_azimuth": 311.4
+      }
+    },
+    {
+      "row": "BRO-11",
+      "start": "2026-12-12T13:40:25Z",
+      "end": "2026-12-12T13:42:45Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-11-58264-1341Z",
+      "norad": 58264,
+      "label": "BRO-11 pass",
+      "notes": "Highest 24\u00b0 at 1341Z (sun -73\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 58264, epoch 2026-12-10 14:24Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T13:41:35Z",
+        "elevation": 23.6,
+        "azimuth": 263.8,
+        "sun_elevation": -72.9,
+        "sun_azimuth": 313.8
+      }
+    },
+    {
+      "row": "HE360 Cluster 11",
+      "start": "2026-12-12T14:03:49Z",
+      "end": "2026-12-12T14:08:41Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 11-62382-1406Z",
+      "norad": 62382,
+      "label": "HAWK-11A pass",
+      "notes": "Highest 79\u00b0 at 1406Z (sun -76\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 62382, epoch 2026-12-10 05:33Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T14:06:15Z",
+        "elevation": 79.4,
+        "azimuth": 147.6,
+        "sun_elevation": -76.0,
+        "sun_azimuth": 331.7
+      }
+    },
+    {
+      "row": "BRO-21",
+      "start": "2026-12-12T14:14:19Z",
+      "end": "2026-12-12T14:17:46Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-21-69007-1416Z",
+      "norad": 69007,
+      "label": "BRO-21 pass",
+      "notes": "Highest 30\u00b0 at 1416Z (sun -77\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 69007, epoch 2026-12-10 12:44Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T14:16:03Z",
+        "elevation": 30.0,
+        "azimuth": 287.0,
+        "sun_elevation": -76.8,
+        "sun_azimuth": 340.7
+      }
+    },
+    {
+      "row": "HE360 Cluster 6",
+      "start": "2026-12-12T14:37:21Z",
+      "end": "2026-12-12T14:42:27Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 6-55327-1439Z",
+      "norad": 55327,
+      "label": "HAWK-6A pass",
+      "notes": "Highest 71\u00b0 at 1439Z (sun -77\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 55327, epoch 2026-12-10 13:39Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T14:39:54Z",
+        "elevation": 71.4,
+        "azimuth": 155.1,
+        "sun_elevation": -77.4,
+        "sun_azimuth": 5.2
+      }
+    },
+    {
+      "row": "BRO-6",
+      "start": "2026-12-12T14:49:23Z",
+      "end": "2026-12-12T14:52:11Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-6-52422-1450Z",
+      "norad": 52422,
+      "label": "BRO-6 pass",
+      "notes": "Highest 31\u00b0 at 1450Z (sun -77\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 52422, epoch 2026-12-10 13:42Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T14:50:47Z",
+        "elevation": 31.5,
+        "azimuth": 261.5,
+        "sun_elevation": -77.0,
+        "sun_azimuth": 16.3
+      }
+    },
+    {
+      "row": "BRO-18",
+      "start": "2026-12-12T14:56:26Z",
+      "end": "2026-12-12T14:59:11Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-18-64550-1457Z",
+      "norad": 64550,
+      "label": "BRO-18 pass",
+      "notes": "Highest 25\u00b0 at 1457Z (sun -76\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 64550, epoch 2026-12-10 13:55Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T14:57:49Z",
+        "elevation": 25.3,
+        "azimuth": 71.9,
+        "sun_elevation": -76.5,
+        "sun_azimuth": 23.0
+      }
+    },
+    {
+      "row": "HE360 Cluster 11",
+      "start": "2026-12-12T15:43:31Z",
+      "end": "2026-12-12T15:46:27Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 11-62382-1544Z",
+      "norad": 62382,
+      "label": "HAWK-11A pass",
+      "notes": "Highest 26\u00b0 at 1544Z (sun -70\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 62382, epoch 2026-12-10 05:33Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T15:44:59Z",
+        "elevation": 25.9,
+        "azimuth": 344.4,
+        "sun_elevation": -70.3,
+        "sun_azimuth": 55.1
+      }
+    },
+    {
+      "row": "HE360 Cluster 15",
+      "start": "2026-12-12T16:14:00Z",
+      "end": "2026-12-12T16:16:34Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 15-101119-1615Z",
+      "norad": 101119,
+      "label": "HAWK-15A pass",
+      "notes": "Highest 23\u00b0 at 1615Z (sun -65\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 101119, epoch 2026-12-10 14:26Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T16:15:17Z",
+        "elevation": 23.1,
+        "azimuth": 126.5,
+        "sun_elevation": -64.9,
+        "sun_azimuth": 66.8
+      }
+    },
+    {
+      "row": "HE360 Cluster 8",
+      "start": "2026-12-12T16:16:17Z",
+      "end": "2026-12-12T16:21:12Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 8-59443-1618Z",
+      "norad": 59443,
+      "label": "HAWK-8A pass",
+      "notes": "Highest 39\u00b0 at 1618Z (sun -64\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59443, epoch 2026-12-10 08:08Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T16:18:44Z",
+        "elevation": 38.7,
+        "azimuth": 140.6,
+        "sun_elevation": -64.3,
+        "sun_azimuth": 67.8
+      }
+    },
+    {
+      "row": "HE360 Cluster 6",
+      "start": "2026-12-12T16:17:06Z",
+      "end": "2026-12-12T16:21:43Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 6-55327-1619Z",
+      "norad": 55327,
+      "label": "HAWK-6A pass",
+      "notes": "Highest 43\u00b0 at 1619Z (sun -64\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 55327, epoch 2026-12-10 13:39Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T16:19:24Z",
+        "elevation": 43.2,
+        "azimuth": 351.5,
+        "sun_elevation": -64.1,
+        "sun_azimuth": 68.0
+      }
+    },
+    {
+      "row": "BRO-12",
+      "start": "2026-12-12T16:37:51Z",
+      "end": "2026-12-12T16:43:20Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-12-59108-1640Z",
+      "norad": 59108,
+      "label": "BRO-12 pass",
+      "notes": "Highest 72\u00b0 at 1640Z (sun -60\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59108, epoch 2026-12-10 14:47Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T16:40:35Z",
+        "elevation": 72.3,
+        "azimuth": 76.2,
+        "sun_elevation": -60.1,
+        "sun_azimuth": 73.8
+      }
+    },
+    {
+      "row": "HE360 Cluster 9",
+      "start": "2026-12-12T16:57:28Z",
+      "end": "2026-12-12T17:03:16Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 9-59446-1700Z",
+      "norad": 59446,
+      "label": "HAWK-9A pass",
+      "notes": "Highest 78\u00b0 at 1700Z (sun -56\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59446, epoch 2026-12-10 08:48Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T17:00:22Z",
+        "elevation": 78.1,
+        "azimuth": 146.0,
+        "sun_elevation": -56.2,
+        "sun_azimuth": 78.2
+      }
+    },
+    {
+      "row": "HE360 Cluster 14",
+      "start": "2026-12-12T17:06:17Z",
+      "end": "2026-12-12T17:08:23Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 14-68448-1707Z",
+      "norad": 68448,
+      "label": "HAWK-14A pass",
+      "notes": "Highest 23\u00b0 at 1707Z (sun -55\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 68448, epoch 2026-12-10 10:44Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T17:07:20Z",
+        "elevation": 22.6,
+        "azimuth": 96.0,
+        "sun_elevation": -54.8,
+        "sun_azimuth": 79.7
+      }
+    },
+    {
+      "row": "Capella-20",
+      "start": "2026-12-12T17:24:14Z",
+      "end": "2026-12-12T17:27:00Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-20-68485-1725Z",
+      "norad": 68485,
+      "label": "CAPELLA-20 (ACADIA-10) pass",
+      "notes": "Highest 50\u00b0 at 1725Z (sun -51\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 68485, epoch 2026-12-10 14:42Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T17:25:37Z",
+        "elevation": 50.5,
+        "azimuth": 99.8,
+        "sun_elevation": -51.1,
+        "sun_azimuth": 83.1
+      }
+    },
+    {
+      "row": "BRO-13",
+      "start": "2026-12-12T17:25:35Z",
+      "end": "2026-12-12T17:29:11Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-13-59107-1727Z",
+      "norad": 59107,
+      "label": "BRO-13 pass",
+      "notes": "Highest 28\u00b0 at 1727Z (sun -51\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59107, epoch 2026-12-10 15:34Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T17:27:23Z",
+        "elevation": 27.6,
+        "azimuth": 263.0,
+        "sun_elevation": -50.8,
+        "sun_azimuth": 83.4
+      }
+    },
+    {
+      "row": "HE360 Cluster 15",
+      "start": "2026-12-12T17:52:39Z",
+      "end": "2026-12-12T17:57:44Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 15-101119-1755Z",
+      "norad": 101119,
+      "label": "HAWK-15A pass",
+      "notes": "Highest 42\u00b0 at 1755Z (sun -45\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 101119, epoch 2026-12-10 14:26Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T17:55:11Z",
+        "elevation": 42.0,
+        "azimuth": 321.7,
+        "sun_elevation": -45.1,
+        "sun_azimuth": 87.9
+      }
+    },
+    {
+      "row": "HE360 Cluster 8",
+      "start": "2026-12-12T17:56:47Z",
+      "end": "2026-12-12T18:01:58Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 8-59443-1759Z",
+      "norad": 59443,
+      "label": "HAWK-8A pass",
+      "notes": "Highest 43\u00b0 at 1759Z (sun -44\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59443, epoch 2026-12-10 08:08Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T17:59:22Z",
+        "elevation": 42.7,
+        "azimuth": 336.4,
+        "sun_elevation": -44.3,
+        "sun_azimuth": 88.5
+      }
+    },
+    {
+      "row": "HE360 Cluster 6",
+      "start": "2026-12-12T17:56:52Z",
+      "end": "2026-12-12T18:01:30Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 6-55327-1759Z",
+      "norad": 55327,
+      "label": "HAWK-6A pass",
+      "notes": "Highest 44\u00b0 at 1759Z (sun -44\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 55327, epoch 2026-12-10 13:39Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T17:59:11Z",
+        "elevation": 43.7,
+        "azimuth": 8.9,
+        "sun_elevation": -44.3,
+        "sun_azimuth": 88.5
+      }
+    },
+    {
+      "row": "BRO-19",
+      "start": "2026-12-12T18:06:37Z",
+      "end": "2026-12-12T18:11:08Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "BRO-19-68422-1808Z",
+      "norad": 68422,
+      "label": "BRO-19 pass",
+      "notes": "Highest 46\u00b0 at 1808Z (sun -42\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 68422, epoch 2026-12-10 10:12Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T18:08:53Z",
+        "elevation": 45.9,
+        "azimuth": 285.3,
+        "sun_elevation": -42.4,
+        "sun_azimuth": 90.0
+      }
+    },
+    {
+      "row": "Capella-13",
+      "start": "2026-12-12T18:17:19Z",
+      "end": "2026-12-12T18:19:43Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-13-60419-1818Z",
+      "norad": 60419,
+      "label": "CAPELLA-13 (ACADIA-3) pass",
+      "notes": "Highest 44\u00b0 at 1818Z (sun -40\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 60419, epoch 2026-12-10 10:55Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T18:18:31Z",
+        "elevation": 43.6,
+        "azimuth": 38.2,
+        "sun_elevation": -40.4,
+        "sun_azimuth": 91.3
+      }
+    },
+    {
+      "row": "HE360 Cluster 9",
+      "start": "2026-12-12T18:39:17Z",
+      "end": "2026-12-12T18:43:22Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 9-59446-1841Z",
+      "norad": 59446,
+      "label": "HAWK-9A pass",
+      "notes": "Highest 29\u00b0 at 1841Z (sun -36\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59446, epoch 2026-12-10 08:48Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T18:41:20Z",
+        "elevation": 29.4,
+        "azimuth": 343.3,
+        "sun_elevation": -35.8,
+        "sun_azimuth": 94.5
+      }
+    },
+    {
+      "row": "HE360 Cluster 11",
+      "start": "2026-12-12T19:01:23Z",
+      "end": "2026-12-12T19:05:24Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 11-62382-1903Z",
+      "norad": 62382,
+      "label": "HAWK-11A pass",
+      "notes": "Highest 36\u00b0 at 1903Z (sun -31\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 62382, epoch 2026-12-10 05:33Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T19:03:24Z",
+        "elevation": 35.7,
+        "azimuth": 21.5,
+        "sun_elevation": -31.3,
+        "sun_azimuth": 97.4
+      }
+    },
+    {
+      "row": "HE360 Cluster 6",
+      "start": "2026-12-12T19:36:09Z",
+      "end": "2026-12-12T19:41:12Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 6-55327-1938Z",
+      "norad": 55327,
+      "label": "HAWK-6A pass",
+      "notes": "Highest 69\u00b0 at 1938Z (sun -24\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 55327, epoch 2026-12-10 13:39Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T19:38:41Z",
+        "elevation": 68.9,
+        "azimuth": 205.3,
+        "sun_elevation": -24.3,
+        "sun_azimuth": 101.9
+      }
+    },
+    {
+      "row": "HE360 Cluster 8",
+      "start": "2026-12-12T19:39:47Z",
+      "end": "2026-12-12T19:41:47Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 8-59443-1940Z",
+      "norad": 59443,
+      "label": "HAWK-8A pass",
+      "notes": "Highest 22\u00b0 at 1940Z (sun -24\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59443, epoch 2026-12-10 08:08Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T19:40:47Z",
+        "elevation": 21.7,
+        "azimuth": 355.1,
+        "sun_elevation": -23.9,
+        "sun_azimuth": 102.2
+      }
+    },
+    {
+      "row": "HE360 Cluster 5",
+      "start": "2026-12-12T19:44:49Z",
+      "end": "2026-12-12T19:48:13Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 5-52757-1946Z",
+      "norad": 52757,
+      "label": "HAWK-5A pass",
+      "notes": "Highest 38\u00b0 at 1946Z (sun -23\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 52757, epoch 2026-12-10 10:34Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T19:46:30Z",
+        "elevation": 38.1,
+        "azimuth": 260.6,
+        "sun_elevation": -22.7,
+        "sun_azimuth": 102.9
+      }
+    },
+    {
+      "row": "Capella-11",
+      "start": "2026-12-12T19:59:58Z",
+      "end": "2026-12-12T20:03:18Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-11-57693-2001Z",
+      "norad": 57693,
+      "label": "CAPELLA-11 (ACADIA-1) pass",
+      "notes": "Highest 63\u00b0 at 2001Z (sun -20\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 57693, epoch 2026-12-09 17:52Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T20:01:38Z",
+        "elevation": 63.4,
+        "azimuth": 318.4,
+        "sun_elevation": -19.7,
+        "sun_azimuth": 104.8
+      }
+    },
+    {
+      "row": "Capella-14",
+      "start": "2026-12-12T20:05:55Z",
+      "end": "2026-12-12T20:07:54Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-14-59444-2006Z",
+      "norad": 59444,
+      "label": "CAPELLA-14 (ACADIA-4) pass",
+      "notes": "Highest 42\u00b0 at 2006Z (sun -19\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 59444, epoch 2026-12-10 13:28Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T20:06:54Z",
+        "elevation": 41.6,
+        "azimuth": 23.6,
+        "sun_elevation": -18.7,
+        "sun_azimuth": 105.5
+      }
+    },
+    {
+      "row": "HE360 Cluster 13",
+      "start": "2026-12-12T20:18:30Z",
+      "end": "2026-12-12T20:23:21Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 13-67392-2020Z",
+      "norad": 67392,
+      "label": "HAWK-13A pass",
+      "notes": "Highest 66\u00b0 at 2020Z (sun -16\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 67392, epoch 2026-12-10 10:51Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T20:20:56Z",
+        "elevation": 65.9,
+        "azimuth": 100.7,
+        "sun_elevation": -16.0,
+        "sun_azimuth": 107.3
+      }
+    },
+    {
+      "row": "HE360 Cluster 9",
+      "start": "2026-12-12T20:22:02Z",
+      "end": "2026-12-12T20:23:47Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 9-59446-2022Z",
+      "norad": 59446,
+      "label": "HAWK-9A pass",
+      "notes": "Highest 21\u00b0 at 2022Z (sun -16\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59446, epoch 2026-12-10 08:48Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T20:22:54Z",
+        "elevation": 21.3,
+        "azimuth": 2.7,
+        "sun_elevation": -15.6,
+        "sun_azimuth": 107.5
+      }
+    },
+    {
+      "row": "Capella-19",
+      "start": "2026-12-12T20:34:25Z",
+      "end": "2026-12-12T20:37:46Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-19-67384-2036Z",
+      "norad": 67384,
+      "label": "CAPELLA-19 (ACADIA-9) pass",
+      "notes": "Highest 67\u00b0 at 2036Z (sun -13\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 67384, epoch 2026-12-10 11:25Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T20:36:05Z",
+        "elevation": 66.9,
+        "azimuth": 284.4,
+        "sun_elevation": -13.1,
+        "sun_azimuth": 109.3
+      }
+    },
+    {
+      "row": "HE360 Cluster 11",
+      "start": "2026-12-12T20:39:45Z",
+      "end": "2026-12-12T20:43:59Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 11-62382-2041Z",
+      "norad": 62382,
+      "label": "HAWK-11A pass",
+      "notes": "Highest 41\u00b0 at 2041Z (sun -12\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 62382, epoch 2026-12-10 05:33Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T20:41:52Z",
+        "elevation": 40.5,
+        "azimuth": 217.1,
+        "sun_elevation": -11.9,
+        "sun_azimuth": 110.0
+      }
+    },
+    {
+      "row": "Capella-18",
+      "start": "2026-12-12T20:49:15Z",
+      "end": "2026-12-12T20:51:39Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-18-67385-2050Z",
+      "norad": 67385,
+      "label": "CAPELLA-18 (ACADIA-8) pass",
+      "notes": "Highest 45\u00b0 at 2050Z (sun -10\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 67385, epoch 2026-12-10 11:39Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T20:50:27Z",
+        "elevation": 44.8,
+        "azimuth": 286.3,
+        "sun_elevation": -10.3,
+        "sun_azimuth": 111.1
+      }
+    },
+    {
+      "row": "HE360 Cluster 12",
+      "start": "2026-12-12T21:03:30Z",
+      "end": "2026-12-12T21:07:57Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 12-64623-2105Z",
+      "norad": 64623,
+      "label": "HAWK-12A pass",
+      "notes": "Highest 44\u00b0 at 2105Z (sun -7\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 64623, epoch 2026-12-10 11:33Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T21:05:44Z",
+        "elevation": 43.6,
+        "azimuth": 285.4,
+        "sun_elevation": -7.4,
+        "sun_azimuth": 113.2
+      }
+    },
+    {
+      "row": "HE360 Cluster 8",
+      "start": "2026-12-12T21:20:31Z",
+      "end": "2026-12-12T21:24:14Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 8-59443-2122Z",
+      "norad": 59443,
+      "label": "HAWK-8A pass",
+      "notes": "Highest 27\u00b0 at 2122Z (sun -4\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59443, epoch 2026-12-10 08:08Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T21:22:23Z",
+        "elevation": 27.1,
+        "azimuth": 14.7,
+        "sun_elevation": -4.4,
+        "sun_azimuth": 115.5
+      }
+    },
+    {
+      "row": "Sentinel-1",
+      "start": "2026-12-12T21:22:27Z",
+      "end": "2026-12-12T21:24:45Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Sentinel-1-66315-2123Z",
+      "norad": 66315,
+      "label": "SENTINEL-1D pass",
+      "notes": "Highest 57\u00b0 at 2123Z (sun -4\u00b0). Threshold 44\u201361\u00b0. Orbit: Celestrak NORAD 66315, epoch 2026-12-10 11:08Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T21:23:36Z",
+        "elevation": 56.6,
+        "azimuth": 285.8,
+        "sun_elevation": -4.1,
+        "sun_azimuth": 115.6
+      }
+    },
+    {
+      "row": "Capella-14",
+      "start": "2026-12-12T21:46:23Z",
+      "end": "2026-12-12T21:47:50Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Capella-14-59444-2147Z",
+      "norad": 59444,
+      "label": "CAPELLA-14 (ACADIA-4) pass",
+      "notes": "Highest 38\u00b0 at 2147Z (sun 0\u00b0). Threshold 35\u201375\u00b0. Orbit: Celestrak NORAD 59444, epoch 2026-12-10 13:28Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T21:47:06Z",
+        "elevation": 38.2,
+        "azimuth": 219.3,
+        "sun_elevation": 0.1,
+        "sun_azimuth": 119.0
+      }
+    },
+    {
+      "row": "HE360 Cluster 16",
+      "start": "2026-12-12T21:54:26Z",
+      "end": "2026-12-12T21:59:28Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 16-101146-2156Z",
+      "norad": 101146,
+      "label": "HAWK-16A pass",
+      "notes": "Highest 78\u00b0 at 2156Z (sun 2\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 101146, epoch 2026-12-10 12:44Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T21:56:57Z",
+        "elevation": 77.8,
+        "azimuth": 258.2,
+        "sun_elevation": 1.8,
+        "sun_azimuth": 120.4
+      }
+    },
+    {
+      "row": "HE360 Cluster 9",
+      "start": "2026-12-12T22:01:55Z",
+      "end": "2026-12-12T22:06:49Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 9-59446-2204Z",
+      "norad": 59446,
+      "label": "HAWK-9A pass",
+      "notes": "Highest 38\u00b0 at 2204Z (sun 3\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59446, epoch 2026-12-10 08:48Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T22:04:22Z",
+        "elevation": 37.7,
+        "azimuth": 21.7,
+        "sun_elevation": 3.1,
+        "sun_azimuth": 121.6
+      }
+    },
+    {
+      "row": "Legion-3",
+      "start": "2026-12-12T22:37:34Z",
+      "end": "2026-12-12T22:40:12Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Legion-3-60452-2238Z",
+      "norad": 60452,
+      "label": "LEGION 3 pass",
+      "notes": "Highest 74\u00b0 at 2238Z (sun 9\u00b0). Threshold 40\u00b0. Orbit: Celestrak NORAD 60452, epoch 2026-12-10 13:27Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T22:38:53Z",
+        "elevation": 73.9,
+        "azimuth": 330.7,
+        "sun_elevation": 8.9,
+        "sun_azimuth": 127.0
+      }
+    },
+    {
+      "row": "Legion-5",
+      "start": "2026-12-12T22:57:57Z",
+      "end": "2026-12-12T22:59:44Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "Legion-5-62900-2258Z",
+      "norad": 62900,
+      "label": "LEGION 5 pass",
+      "notes": "Highest 49\u00b0 at 2258Z (sun 12\u00b0). Threshold 40\u00b0. Orbit: Celestrak NORAD 62900, epoch 2026-12-10 13:28Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T22:58:51Z",
+        "elevation": 48.6,
+        "azimuth": 216.3,
+        "sun_elevation": 12.1,
+        "sun_azimuth": 130.4
+      }
+    },
+    {
+      "row": "HE360 Cluster 8",
+      "start": "2026-12-12T23:00:31Z",
+      "end": "2026-12-12T23:06:21Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 8-59443-2303Z",
+      "norad": 59443,
+      "label": "HAWK-8A pass",
+      "notes": "Highest 88\u00b0 at 2303Z (sun 13\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59443, epoch 2026-12-10 08:08Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T23:03:26Z",
+        "elevation": 87.5,
+        "azimuth": 31.9,
+        "sun_elevation": 12.8,
+        "sun_azimuth": 131.2
+      }
+    },
+    {
+      "row": "HE360 Cluster 1",
+      "start": "2026-12-12T23:17:06Z",
+      "end": "2026-12-12T23:18:11Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 1-43765-2317Z",
+      "norad": 43765,
+      "label": "HAWK-A pass",
+      "notes": "Highest 21\u00b0 at 2317Z (sun 15\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 43765, epoch 2026-12-10 14:01Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T23:17:39Z",
+        "elevation": 20.7,
+        "azimuth": 95.6,
+        "sun_elevation": 14.9,
+        "sun_azimuth": 133.8
+      }
+    },
+    {
+      "row": "HE360 Cluster 2",
+      "start": "2026-12-12T23:31:08Z",
+      "end": "2026-12-12T23:35:40Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 2-47505-2333Z",
+      "norad": 47505,
+      "label": "HAWK-2A pass",
+      "notes": "Highest 78\u00b0 at 2333Z (sun 17\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 47505, epoch 2026-12-10 02:09Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T23:33:24Z",
+        "elevation": 78.0,
+        "azimuth": 282.4,
+        "sun_elevation": 17.2,
+        "sun_azimuth": 136.7
+      }
+    },
+    {
+      "row": "HE360 Cluster 9",
+      "start": "2026-12-12T23:42:26Z",
+      "end": "2026-12-12T23:47:46Z",
+      "status": "Predicted",
+      "seclab": "UNCLASSIFIED",
+      "id": "HE360 Cluster 9-59446-2345Z",
+      "norad": 59446,
+      "label": "HAWK-9A pass",
+      "notes": "Highest 48\u00b0 at 2345Z (sun 19\u00b0). Threshold 20\u00b0. Orbit: Celestrak NORAD 59446, epoch 2026-12-10 08:48Z, fetched 2026-12-10T20:50:48Z.",
+      "pass": {
+        "peak": "2026-12-12T23:45:06Z",
+        "elevation": 47.6,
+        "azimuth": 217.9,
+        "sun_elevation": 18.7,
+        "sun_azimuth": 139.0
+      }
+    }
+  ],
+  "status_styles": {
+    "Predicted": {
+      "fill": "tint"
+    },
+    "Collected": {
+      "fill": "tint"
+    },
+    "High": {
+      "fill": "tint"
+    },
+    "Moderate": {
+      "fill": "tint"
+    },
+    "Low": {
+      "fill": "tint"
+    },
+    "No Concern": {
+      "fill": "tint"
+    }
+  },
+  "icod_ageing": {
+    "ageing_after_hours": 30,
+    "stale_after_hours": 54
+  },
+  "seclabs": {
+    "labels": [
+      {
+        "name": "UNCLASSIFIED",
+        "color": "#1a9850",
+        "text_color": "#ffffff"
+      }
+    ],
+    "ceiling": "UNCLASSIFIED"
+  },
+  "daylight": {
+    "step_minutes": 10,
+    "elevations": [
+      20.8,
+      22.0,
+      23.2,
+      24.3,
+      25.3,
+      26.2,
+      27.1,
+      27.9,
+      28.6,
+      29.3,
+      29.8,
+      30.3,
+      30.7,
+      31.0,
+      31.1,
+      31.2,
+      31.2,
+      31.1,
+      30.9,
+      30.7,
+      30.3,
+      29.8,
+      29.2,
+      28.6,
+      27.9,
+      27.1,
+      26.2,
+      25.2,
+      24.2,
+      23.1,
+      21.9,
+      20.7,
+      19.4,
+      18.1,
+      16.7,
+      15.3,
+      13.8,
+      12.3,
+      10.7,
+      9.1,
+      7.5,
+      5.8,
+      4.1,
+      2.4,
+      0.6,
+      -1.2,
+      -3.0,
+      -4.8,
+      -6.6,
+      -8.5,
+      -10.4,
+      -12.3,
+      -14.2,
+      -16.1,
+      -18.1,
+      -20.1,
+      -22.0,
+      -24.0,
+      -26.0,
+      -28.0,
+      -30.0,
+      -32.0,
+      -34.0,
+      -36.0,
+      -38.1,
+      -40.1,
+      -42.1,
+      -44.2,
+      -46.2,
+      -48.2,
+      -50.2,
+      -52.3,
+      -54.3,
+      -56.3,
+      -58.2,
+      -60.2,
+      -62.1,
+      -64.0,
+      -65.9,
+      -67.7,
+      -69.4,
+      -71.1,
+      -72.7,
+      -74.1,
+      -75.3,
+      -76.3,
+      -77.0,
+      -77.4,
+      -77.4,
+      -77.0,
+      -76.3,
+      -75.3,
+      -74.1,
+      -72.7,
+      -71.1,
+      -69.4,
+      -67.7,
+      -65.9,
+      -64.0,
+      -62.1,
+      -60.2,
+      -58.2,
+      -56.3,
+      -54.3,
+      -52.3,
+      -50.2,
+      -48.2,
+      -46.2,
+      -44.2,
+      -42.1,
+      -40.1,
+      -38.1,
+      -36.1,
+      -34.0,
+      -32.0,
+      -30.0,
+      -28.0,
+      -26.0,
+      -24.0,
+      -22.0,
+      -20.1,
+      -18.1,
+      -16.2,
+      -14.2,
+      -12.3,
+      -10.4,
+      -8.5,
+      -6.7,
+      -4.8,
+      -3.0,
+      -1.2,
+      0.6,
+      2.4,
+      4.1,
+      5.8,
+      7.5,
+      9.1,
+      10.7,
+      12.2,
+      13.8,
+      15.2,
+      16.7,
+      18.1,
+      19.4,
+      20.7
+    ],
+    "sun": {
+      "dawn": "2026-12-12T21:13:31Z",
+      "sunrise": "2026-12-12T21:41:54Z",
+      "sunset": "2026-12-12T07:28:11Z",
+      "dusk": "2026-12-12T07:56:33Z"
+    }
+  },
+  "markers": [],
+  "banners": [],
+  "label": "Abstracted Sync Matrix",
+  "rules": {
+    "GeoEye-1": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Legion-1": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Legion-2": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Legion-3": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Legion-4": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Legion-5": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Legion-6": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Sentinel-2": {
+      "min_elevation": 78,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Sentinel-3 OLCI": {
+      "min_elevation": 50,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "WorldView-1": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "WorldView-2": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "WorldView-3": {
+      "min_elevation": 40,
+      "needs_daylight": true,
+      "group": "EO"
+    },
+    "Capella-11": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-13": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-14": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-15": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-16": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-17": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-18": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-19": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Capella-20": {
+      "min_elevation": 35,
+      "max_elevation": 75,
+      "group": "SAR"
+    },
+    "Sentinel-1": {
+      "min_elevation": 44,
+      "max_elevation": 61,
+      "group": "SAR"
+    },
+    "HE360 Cluster 1": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "HE360 Cluster 2": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "HE360 Cluster 3": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "HE360 Cluster 5": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "HE360 Cluster 6": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "HE360 Cluster 7": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "HE360 Cluster 8": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "HE360 Cluster 9": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "HE360 Cluster 10": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "HE360 Cluster 11": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "HE360 Cluster 12": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "HE360 Cluster 13": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "HE360 Cluster 14": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "HE360 Cluster 15": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "HE360 Cluster 16": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-5": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-6": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-8": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-11": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-12": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-13": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-14": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-15": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-16": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-17": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-18": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-19": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-20": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-21": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-22": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-23": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-31": {
+      "min_elevation": 20,
+      "group": "RF"
+    },
+    "BRO-32": {
+      "min_elevation": 20,
+      "group": "RF"
+    }
+  },
+  "rules_metadata": {
+    "rules_hash": "41fe3f2af400",
+    "catalogue_version": "2026.11.04"
+  }
+}
